@@ -10,7 +10,7 @@ model `deepseek-chat`, one planner attempt plus at most one repair.
 | v0 baseline (planner + engine) | 11/60 = 0.183 | 0.338 | 67,419 | 0.988 |
 | v2 + pushdown optimizer + value repair | 0.183 | 0.338 | 69,594 | 0.988 |
 | v3 + join suffix fix | 0.183 | 0.338 | 72,087 | 0.988 |
-| fs2 + expert few-shot + set-semantics IR | 0.183 | 0.338 | **46,274 (-36%)** | 0.963 |
+| fs2 + expert few-shot + set-semantics IR | 0.200 | 0.338 | **46,274 (-36%)** | 0.963 |
 
 The paper's hand-written TAG reports 0.55 on the same 60 non-aggregation
 queries with Llama-3.1-70B, so this is not a like-for-like comparison
@@ -66,7 +66,7 @@ the world-knowledge queries.
 |---|---|---|---|
 | expert hand-written | 31/60 = 0.517 | 0.637 | 18 |
 | auto TAG (v3) | 11/60 = 0.183 | 0.338 | 901 |
-| auto TAG + few-shot (fs2) | 11/60 = 0.183 | 0.338 | 578 |
+| auto TAG + few-shot (fs2) | 12/60 = 0.200 | 0.338 | 578 |
 
 Paired difference (hand - auto) = +0.333, 95% CI [0.183, 0.467]
 (2000x bootstrap, n=60). Hand-only correct: 24, auto-only correct: 4, both
@@ -81,3 +81,35 @@ The paper reports 0.55 for the hand-written baseline; the same-model
 replication lands at 0.517, so the reference point reproduces. The gap
 therefore cannot be explained by the model swap: with the same model, the gap
 is 33 points and statistically clear.
+
+
+## Same-model matrix, all three arms (deepseek-chat)
+
+Text2SQL follows TAG-Bench's own `tag/text2sql.py`: schema DDL + BIRD-style
+comment + the "(TAG baseline) Text2SQL Input" question, terminated with
+"SELECT ". All arms share the same semantic-operator layer, model and gold.
+
+| method | non-agg EM | ALL | LM calls/query |
+|---|---|---|---|
+| Text2SQL | 13/60 = 0.217 | 0.287 | 1 |
+| auto TAG (v3) | 11/60 = 0.183 | 0.338 | 901 |
+| auto TAG + few-shot (fs2) | 12/60 = 0.200 | 0.338 | 578 |
+| expert hand-written | 31/60 = 0.517 | 0.637 | 18 |
+
+Paired (2000x bootstrap, n=60):
+- auto - text2sql: -0.033, 95% CI [-0.167, +0.117]  (not significant)
+- hand - text2sql: +0.300, 95% CI [+0.183, +0.417]
+- hand - auto: +0.333, 95% CI [+0.183, +0.467]
+
+By type (Text2SQL / auto / auto+fs / hand):
+Match 0.200 / 0.350 / 0.400 / 0.500; Comparison 0.400 / 0.100 / 0.100 / 0.900;
+Ranking 0.050 / 0.100 / 0.100 / 0.150; Aggregation 0.500 / 0.800 / 0.750 / 1.000
+(nonempty only, not correctness).
+
+By capability, non-agg (Text2SQL / auto / auto+fs / hand):
+Knowledge 0.300 / 0.175 / 0.225 / 0.625; Reasoning 0.050 / 0.200 / 0.150 / 0.300.
+
+Text2SQL executed valid SQL on 67/80 queries (83.8%); auto TAG had 79/80 valid
+plans (98.8%). Per-query coverage of the 60 non-aggregation queries: Text2SQL
+only 10, auto only 8, both 3, neither 39 - the two methods are largely
+complementary, which motivates a router (try SQL, fall back to semantic).

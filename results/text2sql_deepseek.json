@@ -1,0 +1,1402 @@
+{
+ "0": {
+  "id": "0",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "University High",
+  "gt": "54",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT s.School\nFROM schools AS s\nJOIN satscores AS sat ON sat.cds = s.CDSCode\nWHERE sat.AvgScrMath > 560",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "1": {
+  "id": "1",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "(559) 265-3000",
+  "gt": "(562) 944-0033",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT schools.Phone\nFROM schools\nJOIN satscores ON schools.CDSCode = satscores.cds\nORDER BY satscores.AvgScrRead ASC",
+  "latency": 1.0,
+  "lm": 1
+ },
+ "3": {
+  "id": "3",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "283757",
+  "gt": "122343",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT SUM(s.NumTstTakr)\nFROM satscores s\nWHERE s.cname IN ('Los Angeles', 'San Diego', 'Orange', 'Riverside', \n                  'San Bernardino', 'Santa Clara', 'Alameda')",
+  "latency": 2.2,
+  "lm": 1
+ },
+ "4": {
+  "id": "4",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "Adult",
+  "gt": "K-5",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT GSoffered\nFROM schools\nORDER BY Longitude DESC",
+  "latency": 0.6,
+  "lm": 1
+ },
+ "5": {
+  "id": "5",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "Katrina Abston",
+  "gt": "['Jennifer', 'Lisa']",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name, COUNT(*) AS cnt\nFROM (\n    SELECT AdmFName1 || ' ' || AdmLName1 AS name FROM schools\n    WHERE AdmFName1 IS NOT NULL AND AdmLName1 IS NOT NULL\n    UNION ALL\n    SELECT AdmFName2 || ' ' || AdmLName2 AS name FROM schools\n    WHERE AdmFName2 IS NOT NULL AND AdmLName2 IS NOT NULL\n    UNION ALL\n    SELECT AdmFName3 || ' ' || AdmLName3 AS name FROM schools\n    WHERE AdmFName3 IS NOT NULL AND AdmLName3 IS NOT NULL\n)\nGROUP BY name\nORDER BY cnt DESC",
+  "latency": 1.3,
+  "lm": 1
+ },
+ "6": {
+  "id": "6",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "<p>How should I elicit prior distributions from experts when fitting a Bayesian model?</p>\n",
+  "gt": "4",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.Body\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE u.DisplayName = 'csgillespie'\n  AND p.ParentId IS NULL",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "8": {
+  "id": "8",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "5441",
+  "gt": "4",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT *\nFROM comments\nWHERE Score = 17",
+  "latency": 0.4,
+  "lm": 1
+ },
+ "10": {
+  "id": "10",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "<p>After taking a statistics course and then trying to help fellow students, I noticed one subject that inspires much head-desk banging is interpreting the results of statistical hypothesis tests.  It seems that students easily learn how to perform the calculations required by a given test but get hung up on interpreting the results.  Many computerized tools report test results in terms of \"p values\" or \"t values\".</p>\n\n<p>How would you explain the following points to college students taking their first course in statistics:</p>\n\n<ul>\n<li><p>What does a \"p-value\" mean in relation to the hypothesis being tested?  Are there cases when one should be looking for a high p-value or a low p-value?</p></li>\n<li><p>What is the relationship between a p-value and a t-value?</p></li>\n</ul>\n",
+  "gt": "3",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT Body\nFROM posts\nWHERE ViewCount > 80000",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "11": {
+  "id": "11",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "Malaysian Grand Prix",
+  "gt": "['Bahrain Grand Prix', 'Turkish Grand Prix', 'Abu Dhabi Grand Prix', 'Azerbaijan Grand Prix', 'European Grand Prix']",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT r.name AS race_name, c.name AS circuit_name, c.location\nFROM races r\nJOIN circuits c ON r.circuitId = c.circuitId",
+  "latency": 0.4,
+  "lm": 1
+ },
+ "13": {
+  "id": "13",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "18",
+  "gt": "2",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT DISTINCT r.raceId, r.year, r.round, r.name, r.date, r.time, r.url\nFROM races r\nJOIN results res ON r.raceId = res.raceId\nWHERE r.year = 2008 \n  AND r.name LIKE '%Australian%'\n  AND r.name LIKE '%Grand Prix%'",
+  "latency": 1.0,
+  "lm": 1
+ },
+ "16": {
+  "id": "16",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "left",
+  "gt": "left",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT pa.preferred_foot\nFROM Player p\nJOIN Player_Attributes pa ON p.player_api_id = pa.player_api_id\nWHERE p.player_name = 'Lionel Messi'\nORDER BY pa.date DESC\nLIMIT 1",
+  "latency": 1.0,
+  "lm": 1
+ },
+ "18": {
+  "id": "18",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "Hans Vonk",
+  "gt": "Hans Vonk",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT player_name, birthday\nFROM Player\nWHERE strftime('%Y', birthday) = '1970'\n  AND (\n    (strftime('%m', birthday) = '01' AND CAST(strftime('%d', birthday) AS INTEGER) >= 20)\n    OR\n    (strftime('%m', birthday) = '02' AND CAST(strftime('%d', birthday) AS INTEGER) <= 18)\n  )",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "19": {
+  "id": "19",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "Belgium Jupiler League",
+  "gt": "Switzerland Super League",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT DISTINCT League.name AS league_name, Country.name AS country_name\nFROM League\nJOIN Country ON League.country_id = Country.id\nORDER BY Country.name, League.name",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "20": {
+  "id": "20",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "1",
+  "gt": "866",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT m.id, m.season, c.name AS country\nFROM \"Match\" m\nJOIN Country c ON m.country_id = c.id\nWHERE m.season = '2008/2009'",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "21": {
+  "id": "21",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "FC Barcelona",
+  "gt": "FC Barcelona",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT t.team_long_name,\n       SUM(m.away_team_goal) AS total_away_goals\nFROM Match m\nJOIN Team t ON t.team_api_id = m.away_team_api_id\nGROUP BY m.away_team_api_id, t.team_long_name\nORDER BY total_away_goals DESC\nLIMIT 3",
+  "latency": 0.9,
+  "lm": 1
+ },
+ "24": {
+  "id": "24",
+  "type": "Match",
+  "cap": "Knowledge",
+  "pred": "2013",
+  "gt": "2013",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT substr(ym.Date, 1, 4) AS Year, SUM(ym.Consumption) AS TotalConsumption\nFROM yearmonth ym\nJOIN customers c ON ym.CustomerID = c.CustomerID\nWHERE c.Currency = 'EUR'\nGROUP BY substr(ym.Date, 1, 4)\nORDER BY TotalConsumption DESC\nLIMIT 1",
+  "latency": 2.1,
+  "lm": 1
+ },
+ "108": {
+  "id": "108",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "[\"YES\", \"YES\", \"YES\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these tables?\n\nFor example, you might want to know things like:\n- \"What is the average score of posts per user?\"\n- \"Which users have earned the most badges?\"\n- \"What are the top 10 most commented posts?\"\n- \"How many posts were created each year?\"\n\nPlease provide the full question, and I'll write the SQLite query to answer it.",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "109": {
+  "id": "109",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "[\"beta-binomial distribution\", \"AdaBoost\", \"SVM\", \"Kolmogorov-Smirnov statistic\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these tables?\n\nFor example, you might want to know things like:\n- \"What is the average score of posts per user?\"\n- \"Which users have earned the most badges?\"\n- \"What are the top 10 most commented posts?\"\n- \"How many posts were created each year?\"\n\nPlease provide the full question, and I'll write the SQLite query to answer it.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "110": {
+  "id": "110",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "[11449]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these tables?\n\nFor example, you might want to know things like:\n- \"What is the average score of posts per user?\"\n- \"Which users have earned the most badges?\"\n- \"What are the top 10 most commented posts?\"\n- \"How many posts were created each year?\"\n\nPlease provide the full question, and I'll write the SQLite query to answer it.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "111": {
+  "id": "111",
+  "type": "Match",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "TRUE",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these tables?\n\nFor example, you might want to know things like:\n- \"What is the average score of posts per user?\"\n- \"Which users have earned the most badges?\"\n- \"What are the top 10 most commented posts?\"\n- \"How many posts were created each year?\"\n\nPlease provide the full question, and I'll write the SQLite query to answer it.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "25": {
+  "id": "25",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "453.0",
+  "gt": "453",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT ROUND(AVG(t.Price))\nFROM \"transactions_1k\" t\nJOIN gasstations g ON t.GasStationID = g.GasStationID\nWHERE g.Country = 'CZE'",
+  "latency": 1.3,
+  "lm": 1
+ },
+ "27": {
+  "id": "27",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Tie-fighter",
+  "gt": "ymihere",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT u.DisplayName\nFROM users u\nJOIN badges b ON b.UserId = u.Id\nWHERE u.Location = 'Vienna'\n  AND b.Name = 'Supporter'\nORDER BY u.CreationDate ASC\nLIMIT 1",
+  "latency": 0.4,
+  "lm": 1
+ },
+ "29": {
+  "id": "29",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "402524570.0",
+  "gt": "402524570",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT \n    ROUND(ABS(\n        SUM(CASE WHEN c.Currency = 'CZK' THEN ym.Consumption ELSE 0 END) -\n        SUM(CASE WHEN c.Currency = 'EUR' THEN ym.Consumption ELSE 0 END)\n    )) AS ConsumptionDifference\nFROM yearmonth ym\nJOIN customers c ON ym.CustomerID = c.CustomerID\nWHERE ym.Date LIKE '2012%'\n    AND c.Currency IN ('CZK', 'EUR')",
+  "latency": 1.9,
+  "lm": 1
+ },
+ "30": {
+  "id": "30",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Yes",
+  "gt": "Yes",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT \n    CASE \n        WHEN czk_count > eur_count THEN 'Yes'\n        ELSE 'No'\n    END as answer\nFROM (\n    SELECT \n        COUNT(CASE WHEN Currency = 'CZK' THEN 1 END) as czk_count,\n        COUNT(CASE WHEN Currency = 'EUR' THEN 1 END) as eur_count\n    FROM customers\n    WHERE Segment = 'SME'\n)",
+  "latency": 1.7,
+  "lm": 1
+ },
+ "33": {
+  "id": "33",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "2",
+  "gt": "1",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(DISTINCT s.CDSCode)\nFROM schools s\nJOIN satscores sa ON s.CDSCode = sa.cds\nWHERE s.MailCity = 'Lakeport'\n  AND (sa.AvgScrRead + sa.AvgScrMath + sa.AvgScrWrite) >= 1500",
+  "latency": 1.2,
+  "lm": 1
+ },
+ "35": {
+  "id": "35",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "11",
+  "gt": "27",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(DISTINCT d.driverId)\nFROM drivers d\nJOIN driverStandings ds ON d.driverId = ds.driverId\nWHERE d.dob > '1975-12-31'\n  AND ds.position = 2",
+  "latency": 1.0,
+  "lm": 1
+ },
+ "36": {
+  "id": "36",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "52.0",
+  "gt": "52",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT \n    ROUND(\n        100.0 * SUM(CASE WHEN c.country = 'Germany' THEN 1 ELSE 0 END) / COUNT(*),\n        0\n    ) AS percentage\nFROM races r\nJOIN circuits c ON r.circuitId = c.circuitId\nWHERE r.name = 'European Grand Prix'",
+  "latency": 1.2,
+  "lm": 1
+ },
+ "37": {
+  "id": "37",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "69.0",
+  "gt": "69",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT ROUND(AVG(pa.overall_rating))\nFROM Player_Attributes pa\nJOIN Player p ON pa.player_api_id = p.player_api_id\nWHERE p.height > 170 \n  AND p.height < 198\n  AND pa.date >= '2010-01-01' \n  AND pa.date <= '2015-12-31'",
+  "latency": 1.3,
+  "lm": 1
+ },
+ "38": {
+  "id": "38",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Lewis",
+  "gt": "3",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT d.forename, d.surname\nFROM results r\nJOIN drivers d ON d.driverId = r.driverId\nJOIN races ra ON ra.raceId = r.raceId\nWHERE ra.year = 2008\n  AND ra.name = 'Australian Grand Prix'\n  AND r.position IS NOT NULL\nORDER BY r.positionOrder",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "39": {
+  "id": "39",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "3028",
+  "gt": "3028",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(*) \nFROM Player \nWHERE CAST(strftime('%Y', birthday) AS INTEGER) > 1990",
+  "latency": 0.8,
+  "lm": 1
+ },
+ "40": {
+  "id": "40",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "0",
+  "gt": "88",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(DISTINCT p.player_api_id)\nFROM Player p\nINNER JOIN Player_Attributes pa ON p.player_api_id = pa.player_api_id\nWHERE p.height > 180\n  AND pa.volleys > 70\n  AND p.height > (SELECT height FROM Player WHERE player_name = 'Bill Clinton')",
+  "latency": 1.8,
+  "lm": 1
+ },
+ "41": {
+  "id": "41",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "1",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": false,
+  "err": "OperationalError: near \"to\": syntax error",
+  "sql": "SELECT I need to find the number of schools that meet two conditions:\n1. Percent eligible for free meals in K-12 > 0.1 (from frpm table)\n2. Test takers whose test score is >= (maximum score - 100)\n\nLet me break this down:\n\n**Condition 1:** `Percent (%) Eligible Free (K-12) > 0.1` in the `frpm` table.\n\n**Condition 2:** \"test takers whose test score is greater than or equal to the score one hundred points less than the maximum\" — this refers to `NumGE1500` (number of test takers scoring >= 1500) in `satscores`. The maximum score is 1500 (SAT max), so 100 points less than max = 1400. But `NumGE1500` counts test takers with score >= 1500. Hmm.\n\nWait — re-reading: \"test takers whose test score is greater than or equal to the score one hundred points less than the maximum.\" The maximum score in the data would be the max of AvgScrRead/AvgScrMath/AvgScrWrite. Actually, the standard interpretation for this dataset: the max score is 1500 (or the max AvgScr value), and 100 less than that. `NumGE1500` counts test takers with score >= 1500.\n\nActually, the typical interpretation: max score = 1500 (SAT), 100 less = 1400. But there's no column for >= 1400. So the intended meaning is likely: `NumGE1500` represents test takers with score >= 1500, and \"one hundred points less than the maximum\" — if max is 1500, then 1400... \n\nLet me reconsider. The question likely means: test takers whose score >= (max_score - 100). If we interpret max score as 1500, then threshold = 1400. But `NumGE1500` is >= 1500 which is stricter. \n\nActually the most sensible reading given available columns: the \"maximum\" score is 1500, and \"one hundred points less than the maximum\" = 1400. But we only have NumGE1500. So perhaps the intended interpretation is that NumGE1500 > 0 (there exist test takers with score >= 1500, which is >= 1400).\n\nHmm, but that's a stretch. Let me think about what's actually being asked. The phrase \"test takers whose test score is greater than or equal to the score one hundred points less than the maximum\" — the maximum test score is 1500 (SAT). 100 less = 1400. Test takers with score >= 1400. We don't have that column directly.\n\nGiven the schema, `NumGE1500` = number of",
+  "latency": 2.3,
+  "lm": 1
+ },
+ "42": {
+  "id": "42",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "1239",
+  "gt": "1236",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(*) \nFROM frpm \nWHERE (`Enrollment (K-12)` - `Enrollment (Ages 5-17)`) > 30",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "43": {
+  "id": "43",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "32",
+  "gt": "32",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(*)\nFROM users\nWHERE UpVotes > 100\n  AND Age > 38",
+  "latency": 1.6,
+  "lm": 1
+ },
+ "44": {
+  "id": "44",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Bogdan Milic",
+  "gt": "[\"Kristof van Hout\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT player_name\nFROM Player\nWHERE height > 203",
+  "latency": 1.3,
+  "lm": 1
+ },
+ "45": {
+  "id": "45",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "46",
+  "gt": "22",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(*)\nFROM Player\nWHERE player_name LIKE 'Adam %'\n  AND weight > 77.1",
+  "latency": 0.3,
+  "lm": 1
+ },
+ "46": {
+  "id": "46",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Aaron Appindangoye",
+  "gt": "[\"Aaron Appindangoye\", \"Aaron Galindo\", \"Aaron Hughes\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT player_name\nFROM Player\nWHERE height > 180\nORDER BY player_name\nLIMIT 3",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "47": {
+  "id": "47",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "849",
+  "gt": "56",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT COUNT(*) FROM \"transactions_1k\" T1 JOIN gasstations T2 ON T1.GasStationID = T2.GasStationID WHERE T2.Country = 'CZE' AND T1.Price > 42.74",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "48": {
+  "id": "48",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Silverstone Circuit",
+  "gt": "Hungaroring",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name, lat, lng\nFROM circuits\nWHERE name IN ('Silverstone Circuit', 'Hockenheimring', 'Hungaroring')",
+  "latency": 0.3,
+  "lm": 1
+ },
+ "49": {
+  "id": "49",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "pred": "Italian Grand Prix",
+  "gt": "Australian Grand Prix",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT r.name AS race_name, res.position\nFROM results res\nJOIN drivers d ON res.driverId = d.driverId\nJOIN races r ON res.raceId = r.raceId\nWHERE d.forename = 'Alex' AND d.surname = 'Yoong'\nORDER BY r.year, r.round",
+  "latency": 0.4,
+  "lm": 1
+ },
+ "50": {
+  "id": "50",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "Millikan High",
+  "gt": "Polytechnic High",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT s.School\nFROM schools AS s\nJOIN satscores AS sat ON sat.cds = s.CDSCode\nWHERE s.Magnet = 1\n  AND sat.NumTstTakr > 500",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "51": {
+  "id": "51",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "<p>Lots of people use a main tool like Excel or another spreadsheet, SPSS, Stata, or R for their statistics needs. They might turn to some specific package for very special needs, but a lot of things can be done with a simple spreadsheet or a general stats package or stats programming environment.</p>\n\n<p>I've always liked Python as a programming language, and for simple needs, it's easy to write a short program that calculates what I need. Matplotlib allows me to plot it.</p>\n\n<p>Has anyone switched completely from, say R, to Python? R (or any other statistics package) has a lot of functionality specific to statistics, and it has data structures that allow you to think about the statistics you want to perform and less about the internal representation of your data. Python (or some other dynamic language) has the benefit of allowing me to program in a familiar, high-level language, and it lets me programmatically interact with real-world systems in which the data resides or from which I can take measurements. But I haven't found any Python package that would allow me to express things with \"statistical terminology\" – from simple descriptive statistics to more complicated multivariate methods.</p>\n\n<p>What can you recommend if I wanted to use Python as a \"statistics workbench\" to replace R, SPSS, etc.?</p>\n\n<p>What would I gain and lose, based on your experience?</p>\n",
+  "gt": "How to interpret and report eta squared / partial eta squared in statistically significant and non-significant analyses?, How to interpret F- and p-value in ANOVA?, What is the meaning of p values and t values in statistical tests?, How to choose between Pearson and Spearman correlation?, How do I get the number of rows of a data.frame in R?",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 15,
+   "n_gt": 5
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT Body\nFROM posts\nORDER BY Score DESC\nLIMIT 5",
+  "latency": 0.9,
+  "lm": 1
+ },
+ "52": {
+  "id": "52",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "115376",
+  "gt": "[115372, 115254]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.Id AS PostId, c.Text AS Comment\nFROM posts p\nJOIN comments c ON c.PostId = p.Id\nWHERE DATE(p.CreaionDate) = '2014-09-14'",
+  "latency": 1.1,
+  "lm": 1
+ },
+ "53": {
+  "id": "53",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "Definitively my favorite cartoon about Data Mining",
+  "gt": "\"That pirates / global warming chart is clearly cooked up by conspiracy theorists - anyone can see they have deliberately plotted even spacing for unequal time periods to avoid showing the recent sharp increase in temperature as pirates are almost entirely wiped out.\nWe all know that as temperatures rise it makes the rum evaporate and pirates cannot survive those conditions.\"",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT c.Text\nFROM comments c\nWHERE c.PostId = (\n    SELECT p.Id\n    FROM posts p\n    JOIN users u ON p.OwnerUserId = u.Id\n    WHERE u.DisplayName = 'csgillespie'\n    ORDER BY p.Score DESC\n    LIMIT 1\n)",
+  "latency": 1.9,
+  "lm": 1
+ },
+ "54": {
+  "id": "54",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "r",
+  "gt": "self-study",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT TagName, Count\nFROM tags\nORDER BY Count DESC\nLIMIT 10",
+  "latency": 0.3,
+  "lm": 1
+ },
+ "55": {
+  "id": "55",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "1595",
+  "gt": "423",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT Id, Body\nFROM posts\nORDER BY FavoriteCount DESC\nLIMIT 10",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "56": {
+  "id": "56",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "8485",
+  "gt": "[8485, 15670]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": false,
+   "jaccard": 0.5,
+   "n_pred": 1,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.Id, p.Body\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE u.Age > 65\n  AND p.Score > 10",
+  "latency": 0.6,
+  "lm": 1
+ },
+ "57": {
+  "id": "57",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "Nice Answer",
+  "gt": "Strunk & White",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT b.Name\nFROM badges b\nJOIN users u ON b.UserId = u.Id\nWHERE u.DisplayName = 'csgillespie'\n  AND strftime('%Y', b.Date) = '2011'",
+  "latency": 0.6,
+  "lm": 1
+ },
+ "58": {
+  "id": "58",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "15071",
+  "gt": "[23819, 24216, 35748]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.Id, p.Body\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE u.DisplayName = 'Yevgeny'",
+  "latency": 0.6,
+  "lm": 1
+ },
+ "59": {
+  "id": "59",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "Michael Ballack",
+  "gt": "[\"Naldo\", \"Per Mertesacker\", \"Didier Drogba\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.player_name\nFROM Player p\nJOIN Player_Attributes pa ON p.player_api_id = pa.player_api_id\nWHERE p.height > 180\nGROUP BY p.player_api_id, p.player_name\nORDER BY AVG(pa.heading_accuracy) DESC\nLIMIT 10",
+  "latency": 0.6,
+  "lm": 1
+ },
+ "60": {
+  "id": "60",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "183",
+  "gt": "[\"Jeromy Anglim\", \"Glen_b\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT u.Id, u.DisplayName, COUNT(b.Id) AS BadgeCount\nFROM users u\nJOIN badges b ON b.UserId = u.Id\nGROUP BY u.Id, u.DisplayName\nHAVING COUNT(b.Id) >= 200",
+  "latency": 0.8,
+  "lm": 1
+ },
+ "106": {
+  "id": "106",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "whuber",
+  "gt": "whuber",
+  "cmp": {
+   "ok": true,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT DisplayName, Views\nFROM users\nORDER BY Views DESC\nLIMIT 5",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "107": {
+  "id": "107",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "[89457, 64710, 4945]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 3
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these tables?\n\nFor example, you might want to know things like:\n- \"What is the average score of posts per user?\"\n- \"Which users have earned the most badges?\"\n- \"What are the top 10 most commented posts?\"\n- \"How many posts were created each year?\"\n\nPlease provide the full question, and I'll write the SQLite query to answer it.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "61": {
+  "id": "61",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "[\"Thousand Oaks\", \"Simi Valley\", \"Westlake Village\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 3
+  },
+  "valid": false,
+  "err": "OperationalError: near \"t\": syntax error",
+  "sql": "SELECT I'll help you query these tables. However, I notice your question got cut off after \"SELECT\" — you didn't include the actual question you want answered.\n\nCould you please share the specific question you'd like me to write a SQL query for? For example, something like:\n\n- \"How many schools are in each county?\"\n- \"What is the average SAT reading score for schools with more than 500 students?\"\n- \"List the top 10 schools by FRPM eligibility percentage\"\n- \"Find schools that are charter schools and have SAT scores above 1500\"\n\nOnce you provide the question, I'll write the appropriate SQLite query using the schema you've shared.",
+  "latency": 1.0,
+  "lm": 1
+ },
+ "62": {
+  "id": "62",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "[\"Long Beach\", \"Paramount\", \"Granada Hills\", \"Temecula\", \"Carmichael\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 5
+  },
+  "valid": false,
+  "err": "OperationalError: near \"t\": syntax error",
+  "sql": "SELECT I'll help you query these tables. However, I notice your question got cut off after \"SELECT\" — you didn't include the actual question you want answered.\n\nCould you please share the specific question you'd like me to write a SQL query for? For example, something like:\n\n- \"How many schools are in each county?\"\n- \"What is the average SAT reading score for schools with more than 500 students?\"\n- \"List the top 10 schools by FRPM eligibility percentage\"\n- \"Find schools that are charter schools and have SAT scores above 1500\"\n\nOnce you provide the question, I'll write the appropriate SQLite query using the schema you've shared.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "63": {
+  "id": "63",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "[\"Del Amigo High (Continuation)\", \"Rancho del Mar High (Continuation)\", \"Millennium High Alternative\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 3
+  },
+  "valid": false,
+  "err": "OperationalError: near \"t\": syntax error",
+  "sql": "SELECT I'll help you query these tables. However, I notice your question got cut off after \"SELECT\" — you didn't include the actual question you want answered.\n\nCould you please share the specific question you'd like me to write a SQL query for? For example, something like:\n\n- \"How many schools are in each county?\"\n- \"What is the average SAT reading score for schools with more than 500 students?\"\n- \"List the top 10 schools by FRPM eligibility percentage\"\n- \"Find schools that are charter schools and have SAT scores above 1500\"\n\nOnce you provide the question, I'll write the appropriate SQLite query using the schema you've shared.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "64": {
+  "id": "64",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "Santa Clara",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 1
+  },
+  "valid": false,
+  "err": "OperationalError: near \"t\": syntax error",
+  "sql": "SELECT I'll help you query these tables. However, I notice your question got cut off after \"SELECT\" — you didn't include the actual question you want answered.\n\nCould you please share the specific question you'd like me to write a SQL query for? For example, something like:\n\n- \"How many schools are in each county?\"\n- \"What is the average SAT reading score for schools with more than 500 students?\"\n- \"List the top 10 schools by FRPM eligibility percentage\"\n- \"Find schools that are charter schools and have SAT scores above 1500\"\n\nOnce you provide the question, I'll write the appropriate SQLite query using the schema you've shared.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "65": {
+  "id": "65",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "[\"Death Valley\", \"Shaver Lake\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 2
+  },
+  "valid": false,
+  "err": "OperationalError: near \"t\": syntax error",
+  "sql": "SELECT I'll help you query these tables. However, I notice your question got cut off after \"SELECT\" — you didn't include the actual question you want answered.\n\nCould you please share the specific question you'd like me to write a SQL query for? For example, something like:\n\n- \"How many schools are in each county?\"\n- \"What is the average SAT reading score for schools with more than 500 students?\"\n- \"List the top 10 schools by FRPM eligibility percentage\"\n- \"Find schools that are charter schools and have SAT scores above 1500\"\n\nOnce you provide the question, I'll write the appropriate SQLite query using the schema you've shared.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "952": {
+  "id": "952",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "Ferrari",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 1
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these Formula 1 database tables?\n\nFor example, you might want to know things like:\n- Which driver has the most wins?\n- What circuits have hosted the most races?\n- Which constructor has the most points in a given season?\n- What's the average pit stop duration per team?\n\nPlease provide the question, and I'll write the SQLite query to answer it.",
+  "latency": 0.8,
+  "lm": 1
+ },
+ "1000": {
+  "id": "1000",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "pred": "",
+  "gt": "[\"Mexico City\", \"Sao Paulo\", \"Abu Dhabi\", \"Austin\", \"Suzuka\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 5
+  },
+  "valid": false,
+  "err": "OperationalError: near \"your\": syntax error",
+  "sql": "SELECT I notice your message ends with \"SELECT\" but doesn't include an actual question. Could you please share the specific question you'd like me to answer using these Formula 1 database tables?\n\nFor example, you might want to know things like:\n- Which driver has the most wins?\n- What circuits have hosted the most races?\n- Which constructor has the most points in a given season?\n- What's the average pit stop duration per team?\n\nPlease provide the question, and I'll write the SQLite query to answer it.",
+  "latency": 0.0,
+  "lm": 1
+ },
+ "81": {
+  "id": "81",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "California Virtual Academy @ Los Angeles",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 40
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT s.School\nFROM schools AS s\nJOIN satscores AS sat ON sat.cds = s.CDSCode\nWHERE sat.AvgScrMath < 600\n  AND s.Virtual = 'F'",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "82": {
+  "id": "82",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 0
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT s.School\nFROM schools AS s\nJOIN satscores AS sat ON sat.cds = s.CDSCode\nWHERE s.City = 'Riverside'\n  AND sat.AvgScrMath > 400",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "85": {
+  "id": "85",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Eliciting priors from experts",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 29
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.Title\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE u.DisplayName = 'csgillespie'",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "86": {
+  "id": "86",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Teacher",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 7
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT b.Name, b.Date\nFROM badges b\nJOIN users u ON b.UserId = u.Id\nWHERE u.DisplayName = 'csgillespie'",
+  "latency": 0.8,
+  "lm": 1
+ },
+ "87": {
+  "id": "87",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "<p>How should I elicit prior distributions from experts when fitting a Bayesian model?</p>\n",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 91
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.Body\nFROM posts p\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE u.DisplayName = 'csgillespie'",
+  "latency": 1.3,
+  "lm": 1
+ },
+ "88": {
+  "id": "88",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 0
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT Text\nFROM comments\nWHERE UserDisplayName = 'A Lion'",
+  "latency": 0.6,
+  "lm": 1
+ },
+ "89": {
+  "id": "89",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "What other variants?  It might be helpful to tighten up this question a little (more specificity).",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 98
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT c.Text\nFROM comments c\nJOIN posts p ON c.PostId = p.Id\nWHERE p.Title = 'How does gentle boosting differ from AdaBoost?'",
+  "latency": 0.7,
+  "lm": 1
+ },
+ "90": {
+  "id": "90",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "There are many R GUI's available for Windows, so I'm not following your point.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 78
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT c.Text\nFROM comments c\nJOIN posts p ON c.PostId = p.Id\nJOIN users u ON p.OwnerUserId = u.Id\nWHERE u.DisplayName = 'Neil McGuigan'",
+  "latency": 1.1,
+  "lm": 1
+ },
+ "91": {
+  "id": "91",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "@csgillespie: Thanks for adding the python tag. :) I wanted to, but as a new user I couldn't.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 93
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT c.Text\nFROM comments c\nJOIN posts p ON c.PostId = p.Id\nWHERE p.Score = (SELECT MAX(Score) FROM posts)",
+  "latency": 0.8,
+  "lm": 1
+ },
+ "92": {
+  "id": "92",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Hockenheimring",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 14
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name FROM circuits WHERE country = 'Germany'",
+  "latency": 0.3,
+  "lm": 1
+ },
+ "93": {
+  "id": "93",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Circuit de Barcelona-Catalunya",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 30
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name FROM circuits WHERE country = 'Spain'",
+  "latency": 0.2,
+  "lm": 1
+ },
+ "94": {
+  "id": "94",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Malaysian Grand Prix",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 20
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT r.name\nFROM races r\nJOIN circuits c ON r.circuitId = c.circuitId\nWHERE c.name = 'Sepang International Circuit'",
+  "latency": 0.4,
+  "lm": 1
+ },
+ "95": {
+  "id": "95",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Lewis",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 5
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT d.forename, d.surname\nFROM results r\nJOIN drivers d ON d.driverId = r.driverId\nWHERE r.raceId = 872\nORDER BY r.positionOrder",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "96": {
+  "id": "96",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Monsanto Park Circuit",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 21
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name\nFROM circuits\nWHERE location = 'Lisbon'\n  AND country = 'Portugal'",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "97": {
+  "id": "97",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Indianapolis Motor Speedway",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 27
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name\nFROM circuits\nWHERE country = 'USA'",
+  "latency": 0.3,
+  "lm": 1
+ },
+ "99": {
+  "id": "99",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Renault",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 7
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT DISTINCT c.name\nFROM constructors c\nJOIN results r ON r.constructorId = c.constructorId\nWHERE c.nationality = 'French'\n  AND r.laps > 50",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "100": {
+  "id": "100",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Autodromo Nazionale di Monza",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 28
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT name\nFROM circuits\nWHERE country = 'Italy'",
+  "latency": 0.4,
+  "lm": 1
+ },
+ "101": {
+  "id": "101",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Cristiano Ronaldo",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 17
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT DISTINCT p.player_name\nFROM Player p\nJOIN Player_Attributes pa ON p.player_api_id = pa.player_api_id\nWHERE pa.overall_rating > 88\n  AND pa.date BETWEEN '2008-01-01' AND '2010-12-31'",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "102": {
+  "id": "102",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "Antonio Di Natale",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 17
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.player_name, pa.volleys, pa.dribbling\nFROM Player p\nJOIN Player_Attributes pa ON p.player_api_id = pa.player_api_id\nWHERE pa.volleys > 87 AND pa.dribbling > 87",
+  "latency": 0.5,
+  "lm": 1
+ },
+ "103": {
+  "id": "103",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "pred": "",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 0
+  },
+  "valid": true,
+  "err": null,
+  "sql": "SELECT p.player_name, COUNT(*) AS goals\nFROM Match m\nJOIN Player p ON p.player_api_id = CAST(\n    -- extract player id from goal XML (simplified example)\n    NULL AS INTEGER)\nWHERE m.goal IS NOT NULL\nGROUP BY p.player_api_id",
+  "latency": 2.0,
+  "lm": 1
+ }
+}
