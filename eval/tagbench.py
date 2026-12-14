@@ -11,8 +11,13 @@ import csv
 import os
 import sqlite3
 
-DB_ROOT = "/root/tagbench/bird/dev_20240627/dev_databases"
-CSV_PATH = "/root/tagbench/TAG-Bench-main/tag_queries.csv"
+import glob as _glob
+
+DB_ROOT = os.environ.get("TAG_BIRD_ROOT", "/root/tagbench/bird/dev_20240627/dev_databases")
+_cands = (["/root/tagbench/TAG-Bench-main/tag_queries.csv",
+           "/root/tagbench/tag_queries.csv"]
+          + _glob.glob("/root/tagbench/**/tag_queries.csv", recursive=True))
+CSV_PATH = next((c for c in _cands if os.path.exists(c)), _cands[0])
 
 
 def db_path(name):
