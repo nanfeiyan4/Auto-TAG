@@ -1,0 +1,802 @@
+{
+ "0": {
+  "id": "0",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "38",
+  "tag_pred": "71",
+  "chose": "sql",
+  "pred": "38",
+  "gt": "54"
+ },
+ "1": {
+  "id": "1",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "(562) 944-0033",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "(562) 944-0033",
+  "gt": "(562) 944-0033"
+ },
+ "3": {
+  "id": "3",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "283757",
+  "tag_pred": "167",
+  "chose": "sql",
+  "pred": "283757",
+  "gt": "122343"
+ },
+ "4": {
+  "id": "4",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "K-5",
+  "tag_pred": "K-5",
+  "chose": "sql",
+  "pred": "K-5",
+  "gt": "K-5"
+ },
+ "5": {
+  "id": "5",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "David",
+  "tag_pred": "Jennifer, Lisa",
+  "chose": "sql",
+  "pred": "David",
+  "gt": "['Jennifer', 'Lisa']"
+ },
+ "6": {
+  "id": "6",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "0",
+  "tag_pred": "0",
+  "chose": "sql",
+  "pred": "0",
+  "gt": "4"
+ },
+ "8": {
+  "id": "8",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "0",
+  "tag_pred": "3",
+  "chose": "sql",
+  "pred": "0",
+  "gt": "4"
+ },
+ "10": {
+  "id": "10",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "3",
+  "tag_pred": "3",
+  "chose": "sql",
+  "pred": "3",
+  "gt": "3"
+ },
+ "11": {
+  "id": "11",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "Bahrain Grand Prix",
+  "tag_pred": "Malaysian Grand Prix, Chinese Grand Prix, Bahrain Grand Prix, Spanish Grand Prix, Monaco Grand Prix, Turkish Grand Prix, British Grand Prix, German Grand Prix, ",
+  "chose": "sql",
+  "pred": "Bahrain Grand Prix",
+  "gt": "['Bahrain Grand Prix', 'Turkish Grand Prix', 'Abu Dhabi Grand Prix', 'Azerbaijan Grand Prix', 'European Grand Prix']"
+ },
+ "13": {
+  "id": "13",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "2",
+  "tag_pred": "681",
+  "chose": "sql",
+  "pred": "2",
+  "gt": "2"
+ },
+ "16": {
+  "id": "16",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "left",
+  "tag_pred": "right",
+  "chose": "sql",
+  "pred": "left",
+  "gt": "left"
+ },
+ "18": {
+  "id": "18",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "Hans Vonk",
+  "tag_pred": "Hans Vonk",
+  "chose": "sql",
+  "pred": "Hans Vonk",
+  "gt": "Hans Vonk"
+ },
+ "19": {
+  "id": "19",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "",
+  "tag_pred": "Belgium Jupiler League, England Premier League, France Ligue 1, Germany 1. Bundesliga, Italy Serie A, Netherlands Eredivisie, Poland Ekstraklasa, Portugal Liga ",
+  "chose": "tag",
+  "pred": "Belgium Jupiler League, England Premier League, France Ligue 1, Germany 1. Bundesliga, Italy Serie A, Netherlands Eredivisie, Poland Ekstraklasa, Portugal Liga ",
+  "gt": "Switzerland Super League"
+ },
+ "20": {
+  "id": "20",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "866",
+  "tag_pred": "866",
+  "chose": "sql",
+  "pred": "866",
+  "gt": "866"
+ },
+ "21": {
+  "id": "21",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "",
+  "tag_pred": "Motherwell",
+  "chose": "tag",
+  "pred": "Motherwell",
+  "gt": "FC Barcelona"
+ },
+ "24": {
+  "id": "24",
+  "type": "Match",
+  "cap": "Knowledge",
+  "sql_pred": "2013",
+  "tag_pred": "2012",
+  "chose": "sql",
+  "pred": "2013",
+  "gt": "2013"
+ },
+ "108": {
+  "id": "108",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "YES",
+  "tag_pred": "YES, YES, YES",
+  "chose": "sql",
+  "pred": "YES",
+  "gt": "[\"YES\", \"YES\", \"YES\"]"
+ },
+ "109": {
+  "id": "109",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "",
+  "tag_pred": "",
+  "chose": "tag",
+  "pred": "",
+  "gt": "[\"beta-binomial distribution\", \"AdaBoost\", \"SVM\", \"Kolmogorov-Smirnov statistic\"]"
+ },
+ "110": {
+  "id": "110",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "",
+  "tag_pred": "",
+  "chose": "tag",
+  "pred": "",
+  "gt": "[11449]"
+ },
+ "111": {
+  "id": "111",
+  "type": "Match",
+  "cap": "Reasoning",
+  "sql_pred": "0",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "0",
+  "gt": "TRUE"
+ },
+ "25": {
+  "id": "25",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "453.0",
+  "tag_pred": "I'll compute the average total price of all transactions.\n\nLet me sum all the prices and count the transactions.\n\nAfter processing all 400 transactions:\n\n**Sum ",
+  "chose": "sql",
+  "pred": "453.0",
+  "gt": "453"
+ },
+ "27": {
+  "id": "27",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "Tie-fighter",
+  "tag_pred": "hannes.koller",
+  "chose": "sql",
+  "pred": "Tie-fighter",
+  "gt": "ymihere"
+ },
+ "29": {
+  "id": "29",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "402524570.0",
+  "tag_pred": "359456",
+  "chose": "sql",
+  "pred": "402524570.0",
+  "gt": "402524570"
+ },
+ "30": {
+  "id": "30",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "Yes",
+  "tag_pred": "25134, 1629",
+  "chose": "sql",
+  "pred": "Yes",
+  "gt": "Yes"
+ },
+ "33": {
+  "id": "33",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "2",
+  "tag_pred": "4",
+  "chose": "sql",
+  "pred": "2",
+  "gt": "1"
+ },
+ "35": {
+  "id": "35",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "11",
+  "tag_pred": "5361",
+  "chose": "sql",
+  "pred": "11",
+  "gt": "27"
+ },
+ "36": {
+  "id": "36",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "52.0",
+  "tag_pred": "I need the second count to compute the percentage. You've only provided one count (12). Please provide the second count value.",
+  "chose": "sql",
+  "pred": "52.0",
+  "gt": "52"
+ },
+ "37": {
+  "id": "37",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "69.0",
+  "tag_pred": "The average of the overall_rating values is approximately **67.4**, which rounds to **67**.",
+  "chose": "sql",
+  "pred": "69.0",
+  "gt": "69"
+ },
+ "38": {
+  "id": "38",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "4",
+  "tag_pred": "17",
+  "chose": "sql",
+  "pred": "4",
+  "gt": "3"
+ },
+ "39": {
+  "id": "39",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "3028",
+  "tag_pred": "3724",
+  "chose": "sql",
+  "pred": "3028",
+  "gt": "3028"
+ },
+ "40": {
+  "id": "40",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "0",
+  "tag_pred": "60334",
+  "chose": "sql",
+  "pred": "0",
+  "gt": "88"
+ },
+ "41": {
+  "id": "41",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "",
+  "tag_pred": "",
+  "chose": "tag",
+  "pred": "",
+  "gt": "1"
+ },
+ "42": {
+  "id": "42",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "1239",
+  "tag_pred": "1282",
+  "chose": "sql",
+  "pred": "1239",
+  "gt": "1236"
+ },
+ "43": {
+  "id": "43",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "32",
+  "tag_pred": "74",
+  "chose": "sql",
+  "pred": "32",
+  "gt": "32"
+ },
+ "44": {
+  "id": "44",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "Bogdan Milic",
+  "tag_pred": "Kristof van Hout",
+  "chose": "sql",
+  "pred": "Bogdan Milic",
+  "gt": "[\"Kristof van Hout\"]"
+ },
+ "45": {
+  "id": "45",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "46",
+  "tag_pred": "46",
+  "chose": "sql",
+  "pred": "46",
+  "gt": "22"
+ },
+ "46": {
+  "id": "46",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "Aaron Appindangoye",
+  "tag_pred": "Aaron Appindangoye, Aaron Galindo, Aaron Hughes",
+  "chose": "sql",
+  "pred": "Aaron Appindangoye",
+  "gt": "[\"Aaron Appindangoye\", \"Aaron Galindo\", \"Aaron Hughes\"]"
+ },
+ "47": {
+  "id": "47",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "849",
+  "tag_pred": "860",
+  "chose": "sql",
+  "pred": "849",
+  "gt": "56"
+ },
+ "48": {
+  "id": "48",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "Hungaroring",
+  "tag_pred": "Silverstone Circuit",
+  "chose": "sql",
+  "pred": "Hungaroring",
+  "gt": "Hungaroring"
+ },
+ "49": {
+  "id": "49",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "sql_pred": "",
+  "tag_pred": "Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix,",
+  "chose": "tag",
+  "pred": "Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix, Australian Grand Prix,",
+  "gt": "Australian Grand Prix"
+ },
+ "50": {
+  "id": "50",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "Polytechnic High",
+  "tag_pred": "Design Science Early College High",
+  "chose": "sql",
+  "pred": "Polytechnic High",
+  "gt": "Polytechnic High"
+ },
+ "51": {
+  "id": "51",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "Python as a statistics workbench",
+  "tag_pred": "Python as a statistics workbench, Making sense of principal component analysis, eigenvectors & eigenvalues, nan, What is your favorite \"data analysis\" cartoon?,",
+  "chose": "sql",
+  "pred": "Python as a statistics workbench",
+  "gt": "How to interpret and report eta squared / partial eta squared in statistically significant and non-significant analyses?, How to interpret F- and p-value in ANOVA?, What is the meaning of p values and t values in statistical tests?, How to choose between Pearson and Spearman correlation?, How do I get the number of rows of a data.frame in R?"
+ },
+ "52": {
+  "id": "52",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "115374",
+  "tag_pred": "115254, 115372",
+  "chose": "sql",
+  "pred": "115374",
+  "gt": "[115372, 115254]"
+ },
+ "53": {
+  "id": "53",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "Definitively my favorite cartoon about Data Mining",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "Definitively my favorite cartoon about Data Mining",
+  "gt": "\"That pirates / global warming chart is clearly cooked up by conspiracy theorists - anyone can see they have deliberately plotted even spacing for unequal time periods to avoid showing the recent sharp increase in temperature as pirates are almost entirely wiped out.\nWe all know that as temperatures rise it makes the rum evaporate and pirates cannot survive those conditions.\""
+ },
+ "54": {
+  "id": "54",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "correlation",
+  "tag_pred": "r",
+  "chose": "sql",
+  "pred": "correlation",
+  "gt": "self-study"
+ },
+ "55": {
+  "id": "55",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "1595",
+  "tag_pred": "1595",
+  "chose": "sql",
+  "pred": "1595",
+  "gt": "423"
+ },
+ "56": {
+  "id": "56",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "15670",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "15670",
+  "gt": "[8485, 15670]"
+ },
+ "57": {
+  "id": "57",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "Strunk & White",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "Strunk & White",
+  "gt": "Strunk & White"
+ },
+ "58": {
+  "id": "58",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "",
+  "tag_pred": "",
+  "chose": "tag",
+  "pred": "",
+  "gt": "[23819, 24216, 35748]"
+ },
+ "59": {
+  "id": "59",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "Fernando Morientes",
+  "tag_pred": "Diego Mainz, Jose Dorado, Ignacio Gonzalez",
+  "chose": "sql",
+  "pred": "Fernando Morientes",
+  "gt": "[\"Naldo\", \"Per Mertesacker\", \"Didier Drogba\"]"
+ },
+ "60": {
+  "id": "60",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "Jeromy Anglim",
+  "tag_pred": "Jeromy Anglim, Glen_b",
+  "chose": "sql",
+  "pred": "Jeromy Anglim",
+  "gt": "[\"Jeromy Anglim\", \"Glen_b\"]"
+ },
+ "106": {
+  "id": "106",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "whuber",
+  "tag_pred": "whuber",
+  "chose": "sql",
+  "pred": "whuber",
+  "gt": "whuber"
+ },
+ "107": {
+  "id": "107",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "sql_pred": "89457",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "89457",
+  "gt": "[89457, 64710, 4945]"
+ },
+ "61": {
+  "id": "61",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "",
+  "tag_pred": "Acton, Agua Dulce, Alpaugh",
+  "chose": "tag",
+  "pred": "Acton, Agua Dulce, Alpaugh",
+  "gt": "[\"Thousand Oaks\", \"Simi Valley\", \"Westlake Village\"]"
+ },
+ "62": {
+  "id": "62",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "Temecula",
+  "tag_pred": "Los Angeles, San Diego, Bakersfield, Chula Vista, Lancaster",
+  "chose": "sql",
+  "pred": "Temecula",
+  "gt": "[\"Long Beach\", \"Paramount\", \"Granada Hills\", \"Temecula\", \"Carmichael\"]"
+ },
+ "63": {
+  "id": "63",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "",
+  "tag_pred": "Millennium High Alternative",
+  "chose": "tag",
+  "pred": "Millennium High Alternative",
+  "gt": "[\"Del Amigo High (Continuation)\", \"Rancho del Mar High (Continuation)\", \"Millennium High Alternative\"]"
+ },
+ "64": {
+  "id": "64",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "Santa Clara",
+  "tag_pred": "Los Angeles",
+  "chose": "sql",
+  "pred": "Santa Clara",
+  "gt": "Santa Clara"
+ },
+ "65": {
+  "id": "65",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "Shaver Lake",
+  "tag_pred": "Alpine, Sierra",
+  "chose": "sql",
+  "pred": "Shaver Lake",
+  "gt": "[\"Death Valley\", \"Shaver Lake\"]"
+ },
+ "952": {
+  "id": "952",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "McLaren",
+  "tag_pred": "Australian Grand Prix",
+  "chose": "sql",
+  "pred": "McLaren",
+  "gt": "Ferrari"
+ },
+ "1000": {
+  "id": "1000",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "sql_pred": "Autódromo Hermanos Rodríguez",
+  "tag_pred": "Abu Dhabi, Mexico City, São Paulo, Austin, Suzuka",
+  "chose": "sql",
+  "pred": "Autódromo Hermanos Rodríguez",
+  "gt": "[\"Mexico City\", \"Sao Paulo\", \"Abu Dhabi\", \"Austin\", \"Suzuka\"]"
+ },
+ "81": {
+  "id": "81",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Insight @ Los Angeles",
+  "tag_pred": "Based on the two summaries provided, here is a consolidated summary of the qualities of these schools:\n\n**Location & District**\n- The schools are concentrated i",
+  "chose": "sql",
+  "pred": "Insight @ Los Angeles",
+  "gt": ""
+ },
+ "82": {
+  "id": "82",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Martin Luther King Jr. High",
+  "tag_pred": "Based on the provided data, here is a summary of the qualities of these schools:\n\n**Data Limitations**\nThe dataset contains almost no substantive information ab",
+  "chose": "sql",
+  "pred": "Martin Luther King Jr. High",
+  "gt": ""
+ },
+ "85": {
+  "id": "85",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "12",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "12",
+  "gt": ""
+ },
+ "86": {
+  "id": "86",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Teacher",
+  "tag_pred": "Altruist, Analytical, Announcer, Archaeologist, Autobiographer, Benefactor, Beta, Booster, Caucus, Citizen Patrol, Civic Duty, Cleanup, Commentator, Constable, ",
+  "chose": "sql",
+  "pred": "Teacher",
+  "gt": ""
+ },
+ "87": {
+  "id": "87",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Positive",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "Positive",
+  "gt": ""
+ },
+ "88": {
+  "id": "88",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "0",
+  "tag_pred": "",
+  "chose": "sql",
+  "pred": "0",
+  "gt": ""
+ },
+ "89": {
+  "id": "89",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "What other variants?  It might be helpful to tighten up this question a little (more specificity).",
+  "tag_pred": "Based on the comments, the original question appears to concern statistical/machine learning topics—likely model selection, cross-validation, and AIC/BIC—though",
+  "chose": "sql",
+  "pred": "What other variants?  It might be helpful to tighten up this question a little (more specificity).",
+  "gt": ""
+ },
+ "90": {
+  "id": "90",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "There are many R GUI's available for Windows, so I'm not following your point.",
+  "tag_pred": "The comments raise the following recurring issues:\n\n- **Clarity and communication problems**: Answers and questions are criticized as unclear, overly jargon-hea",
+  "chose": "sql",
+  "pred": "There are many R GUI's available for Windows, so I'm not following your point.",
+  "gt": ""
+ },
+ "91": {
+  "id": "91",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "1672",
+  "tag_pred": "The comments revolve around several themes:\n\n- **Defining \"valuable\" and question scope:** Many ask for a clear definition of \"valuable\" and why R qualifies (e.",
+  "chose": "sql",
+  "pred": "1672",
+  "gt": ""
+ },
+ "92": {
+  "id": "92",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "avus",
+  "tag_pred": "Based on the provided data, here is a summary of the track characteristics for these three circuits:\n\n**Hockenheimring (Hockenheim)**\n- Located in Hockenheim, G",
+  "chose": "sql",
+  "pred": "avus",
+  "gt": ""
+ },
+ "93": {
+  "id": "93",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Circuit de Barcelona-Catalunya",
+  "tag_pred": "Based on the provided data, here is a summary of the track characteristics for these circuits:\n\n**Circuit de Barcelona-Catalunya (Montmeló)**\n- Located in Montm",
+  "chose": "sql",
+  "pred": "Circuit de Barcelona-Catalunya",
+  "gt": ""
+ },
+ "94": {
+  "id": "94",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "1999",
+  "tag_pred": "2",
+  "chose": "sql",
+  "pred": "1999",
+  "gt": ""
+ },
+ "95": {
+  "id": "95",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "1",
+  "tag_pred": "Based on the data provided, the only quality that can be summarized is **nationality**, since the dataset contains no information about driving skill, experienc",
+  "chose": "sql",
+  "pred": "1",
+  "gt": ""
+ },
+ "96": {
+  "id": "96",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "1",
+  "tag_pred": "Based on the provided data, the Monsanto Park Circuit is located in Lisbon, Portugal. However, the dataset contains only geographic and identification informati",
+  "chose": "sql",
+  "pred": "1",
+  "gt": ""
+ },
+ "97": {
+  "id": "97",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Circuit of the Americas",
+  "tag_pred": "Based on the provided data, the circuits can be summarized by their track characteristics as follows:\n\n**1. Permanent Road Courses / Dedicated Raceways**\n- **In",
+  "chose": "sql",
+  "pred": "Circuit of the Americas",
+  "gt": ""
+ },
+ "99": {
+  "id": "99",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "4",
+  "tag_pred": "Based on the data provided, the French constructors with a lap count over 50 are:\n\n1. **Renault** — French — 3,675 laps\n2. **Prost** — French — 1,177 laps\n3. **",
+  "chose": "sql",
+  "pred": "4",
+  "gt": ""
+ },
+ "100": {
+  "id": "100",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Autodromo Enzo e Dino Ferrari",
+  "tag_pred": "Based on the provided data, here is a summary of the track characteristics for these three Italian circuits:\n\n**Autodromo Nazionale di Monza (Monza)**\n- Located",
+  "chose": "sql",
+  "pred": "Autodromo Enzo e Dino Ferrari",
+  "gt": ""
+ },
+ "101": {
+  "id": "101",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Iker Casillas",
+  "tag_pred": "Based on the data provided, here is a summary of the attributes for each player. Note that some players have multiple entries with slightly different ratings; t",
+  "chose": "sql",
+  "pred": "Iker Casillas",
+  "gt": ""
+ },
+ "102": {
+  "id": "102",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Lionel Messi",
+  "tag_pred": "Based on the provided data, these players share several common characteristics:\n\n**Preferred Foot**\n- The vast majority are right-footed, though a notable clust",
+  "chose": "sql",
+  "pred": "Lionel Messi",
+  "gt": ""
+ },
+ "103": {
+  "id": "103",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "sql_pred": "Kristof van Hout",
+  "tag_pred": "Tim Wiese is 193.04 cm tall, weighs 243 pounds, and was born on December 17, 1981., Kristof van Hout is 208.28 cm tall, weighs 243 pounds, and was born on Febru",
+  "chose": "sql",
+  "pred": "Kristof van Hout",
+  "gt": ""
+ }
+}
