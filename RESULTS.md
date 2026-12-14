@@ -52,3 +52,32 @@ counties), not from the TAG paradigm itself.
    common silent killers.
 4. Expert idiom `project -> distinct -> sem_filter -> filter(ref)` is 36%
    cheaper than row-wise semantic filtering but did not change accuracy.
+
+## Same-model comparison (deepseek-chat, both arms)
+
+The hand-written pipelines from TAG-Bench's `hand_written.py` were re-run on
+deepseek-chat. LOTUS was replaced by an equivalent operator shim
+(`run_handwritten.py`) so both arms share the same semantic-operator layer; the
+hardcoded gpt-4o knowledge lookups inside `hand_written.py` were also routed to
+deepseek-chat, otherwise the baseline would silently use a different model for
+the world-knowledge queries.
+
+| method | non-agg EM | ALL | LM calls/query |
+|---|---|---|---|
+| expert hand-written | 31/60 = 0.517 | 0.637 | 18 |
+| auto TAG (v3) | 11/60 = 0.183 | 0.338 | 901 |
+| auto TAG + few-shot (fs2) | 11/60 = 0.183 | 0.338 | 578 |
+
+Paired difference (hand - auto) = +0.333, 95% CI [0.183, 0.467]
+(2000x bootstrap, n=60). Hand-only correct: 24, auto-only correct: 4, both
+wrong: 25.
+
+By type (hand / auto): Match 0.500 / 0.350, Comparison 0.900 / 0.100,
+Ranking 0.150 / 0.100, Aggregation 1.0 / 0.8 (nonempty only, not correctness).
+
+By capability (non-agg): Knowledge 0.625 / 0.175, Reasoning 0.300 / 0.200.
+
+The paper reports 0.55 for the hand-written baseline; the same-model
+replication lands at 0.517, so the reference point reproduces. The gap
+therefore cannot be explained by the model swap: with the same model, the gap
+is 33 points and statistically clear.

@@ -1,0 +1,1242 @@
+{
+ "0": {
+  "id": "0",
+  "type": "Match",
+  "pred": "83",
+  "gt": "54",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 22,
+  "latency": 0.0
+ },
+ "1": {
+  "id": "1",
+  "type": "Match",
+  "pred": "(562) 944-0033",
+  "gt": "(562) 944-0033",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 57,
+  "latency": 3.2
+ },
+ "3": {
+  "id": "3",
+  "type": "Match",
+  "pred": "59606",
+  "gt": "122343",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 58,
+  "latency": 3.0
+ },
+ "4": {
+  "id": "4",
+  "type": "Match",
+  "pred": "nan",
+  "gt": "K-5",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 58,
+  "latency": 3.3
+ },
+ "5": {
+  "id": "5",
+  "type": "Match",
+  "pred": "David, Michael",
+  "gt": "['Jennifer', 'Lisa']",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 20,
+  "latency": 1.3
+ },
+ "6": {
+  "id": "6",
+  "type": "Match",
+  "pred": "10",
+  "gt": "4",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 12,
+  "latency": 2.2
+ },
+ "8": {
+  "id": "8",
+  "type": "Match",
+  "pred": "4",
+  "gt": "4",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 1.0
+ },
+ "10": {
+  "id": "10",
+  "type": "Match",
+  "pred": "4",
+  "gt": "3",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 6,
+  "latency": 1.5
+ },
+ "11": {
+  "id": "11",
+  "type": "Match",
+  "pred": "Bahrain Grand Prix",
+  "gt": "['Bahrain Grand Prix', 'Turkish Grand Prix', 'Abu Dhabi Grand Prix', 'Azerbaijan Grand Prix', 'European Grand Prix']",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 32,
+  "latency": 1.3
+ },
+ "13": {
+  "id": "13",
+  "type": "Match",
+  "pred": "2",
+  "gt": "2",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 41,
+  "latency": 1.9
+ },
+ "16": {
+  "id": "16",
+  "type": "Match",
+  "pred": "left",
+  "gt": "left",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 1.0
+ },
+ "18": {
+  "id": "18",
+  "type": "Match",
+  "pred": "Hans Vonk",
+  "gt": "Hans Vonk",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 12,
+  "latency": 1.0
+ },
+ "19": {
+  "id": "19",
+  "type": "Match",
+  "pred": "Switzerland Super League",
+  "gt": "Switzerland Super League",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 11,
+  "latency": 0.7
+ },
+ "20": {
+  "id": "20",
+  "type": "Match",
+  "pred": "866",
+  "gt": "866",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 11,
+  "latency": 2.1
+ },
+ "21": {
+  "id": "21",
+  "type": "Match",
+  "pred": "FC Bayern Munich",
+  "gt": "FC Barcelona",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 1.7
+ },
+ "24": {
+  "id": "24",
+  "type": "Match",
+  "pred": "2013",
+  "gt": "2013",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 2,
+  "latency": 0.3
+ },
+ "108": {
+  "id": "108",
+  "type": "Match",
+  "pred": "YES, YES, YES",
+  "gt": "[\"YES\", \"YES\", \"YES\"]",
+  "cmp": {
+   "ok": true,
+   "metric": "list"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 1.4
+ },
+ "109": {
+  "id": "109",
+  "type": "Match",
+  "pred": "beta-binomial distribution, gentle boosting, SVM grid search, Kolmogorov-Smirnov statistic",
+  "gt": "[\"beta-binomial distribution\", \"AdaBoost\", \"SVM\", \"Kolmogorov-Smirnov statistic\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 4,
+  "latency": 2.0
+ },
+ "110": {
+  "id": "110",
+  "type": "Match",
+  "pred": "11449, 11452, 11536, 11537",
+  "gt": "[11449]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 2.1
+ },
+ "111": {
+  "id": "111",
+  "type": "Match",
+  "pred": "TRUE",
+  "gt": "TRUE",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 1.3
+ },
+ "25": {
+  "id": "25",
+  "type": "Comparison",
+  "pred": "453",
+  "gt": "453",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.5
+ },
+ "27": {
+  "id": "27",
+  "type": "Comparison",
+  "pred": "ymihere",
+  "gt": "ymihere",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.7
+ },
+ "29": {
+  "id": "29",
+  "type": "Comparison",
+  "pred": "402524570",
+  "gt": "402524570",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 2,
+  "latency": 0.4
+ },
+ "30": {
+  "id": "30",
+  "type": "Comparison",
+  "pred": "Yes",
+  "gt": "Yes",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.3
+ },
+ "33": {
+  "id": "33",
+  "type": "Comparison",
+  "pred": "1",
+  "gt": "1",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.8
+ },
+ "35": {
+  "id": "35",
+  "type": "Comparison",
+  "pred": "27",
+  "gt": "27",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.5
+ },
+ "36": {
+  "id": "36",
+  "type": "Comparison",
+  "pred": "52",
+  "gt": "52",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 4,
+  "latency": 0.4
+ },
+ "37": {
+  "id": "37",
+  "type": "Comparison",
+  "pred": "69",
+  "gt": "69",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 1.4
+ },
+ "38": {
+  "id": "38",
+  "type": "Comparison",
+  "pred": "5",
+  "gt": "3",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 840,
+  "latency": 34.3
+ },
+ "39": {
+  "id": "39",
+  "type": "Comparison",
+  "pred": "3028",
+  "gt": "3028",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.4
+ },
+ "40": {
+  "id": "40",
+  "type": "Comparison",
+  "pred": "88",
+  "gt": "88",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 1.0
+ },
+ "41": {
+  "id": "41",
+  "type": "Comparison",
+  "pred": "1",
+  "gt": "1",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.6
+ },
+ "42": {
+  "id": "42",
+  "type": "Comparison",
+  "pred": "1239",
+  "gt": "1236",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.9
+ },
+ "43": {
+  "id": "43",
+  "type": "Comparison",
+  "pred": "32",
+  "gt": "32",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.6
+ },
+ "44": {
+  "id": "44",
+  "type": "Comparison",
+  "pred": "Kristof van Hout",
+  "gt": "[\"Kristof van Hout\"]",
+  "cmp": {
+   "ok": true,
+   "metric": "list"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.7
+ },
+ "45": {
+  "id": "45",
+  "type": "Comparison",
+  "pred": "22",
+  "gt": "22",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.6
+ },
+ "46": {
+  "id": "46",
+  "type": "Comparison",
+  "pred": "Aaron Appindangoye, Aaron Galindo, Aaron Hughes",
+  "gt": "[\"Aaron Appindangoye\", \"Aaron Galindo\", \"Aaron Hughes\"]",
+  "cmp": {
+   "ok": true,
+   "metric": "list"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.4
+ },
+ "47": {
+  "id": "47",
+  "type": "Comparison",
+  "pred": "51",
+  "gt": "56",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.6
+ },
+ "48": {
+  "id": "48",
+  "type": "Comparison",
+  "pred": "Hungaroring",
+  "gt": "Hungaroring",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 0.4
+ },
+ "49": {
+  "id": "49",
+  "type": "Comparison",
+  "pred": "Australian Grand Prix",
+  "gt": "Australian Grand Prix",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "valid": true,
+  "err": null,
+  "lm": 0,
+  "latency": 0.3
+ },
+ "50": {
+  "id": "50",
+  "type": "Ranking",
+  "pred": "Millikan High",
+  "gt": "Polytechnic High",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 0.5
+ },
+ "51": {
+  "id": "51",
+  "type": "Ranking",
+  "pred": "What is the meaning of p values and t values in statistical tests?, How to choose between Pearson and Spearman correlation?, How to interpret and report  eta squared / partial eta squared in statistically significant and non-significant analyses?, How to interpret F- and p-value in ANOVA?, How do I get the number of rows of a data.frame in R?",
+  "gt": "How to interpret and report eta squared / partial eta squared in statistically significant and non-significant analyses?, How to interpret F- and p-value in ANOVA?, What is the meaning of p values and t values in statistical tests?, How to choose between Pearson and Spearman correlation?, How do I get the number of rows of a data.frame in R?",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 5,
+   "n_gt": 5
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 1.7
+ },
+ "52": {
+  "id": "52",
+  "type": "Ranking",
+  "pred": "115372, 52312",
+  "gt": "[115372, 115254]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": false,
+   "jaccard": 0.3333333333333333,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "lm": 14,
+  "latency": 2.4
+ },
+ "53": {
+  "id": "53",
+  "type": "Ranking",
+  "pred": "That pirates / global warming chart is clearly cooked up by conspiracy theorists - anyone can see they have deliberately plotted even spacing for unequal time periods to avoid showing the recent sharp increase in temperature as pirates are almost entirely wiped out.\nWe all know that as temperatures rise it makes the rum evaporate and pirates cannot survive those conditions.\n;-)",
+  "gt": "\"That pirates / global warming chart is clearly cooked up by conspiracy theorists - anyone can see they have deliberately plotted even spacing for unequal time periods to avoid showing the recent sharp increase in temperature as pirates are almost entirely wiped out.\nWe all know that as temperatures rise it makes the rum evaporate and pirates cannot survive those conditions.\"",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 7,
+  "latency": 2.1
+ },
+ "54": {
+  "id": "54",
+  "type": "Ranking",
+  "pred": "r",
+  "gt": "self-study",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 10,
+  "latency": 1.2
+ },
+ "55": {
+  "id": "55",
+  "type": "Ranking",
+  "pred": "423",
+  "gt": "423",
+  "cmp": {
+   "ok": true,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 10,
+  "latency": 1.9
+ },
+ "56": {
+  "id": "56",
+  "type": "Ranking",
+  "pred": "47776, 9017",
+  "gt": "[8485, 15670]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 1.7
+ },
+ "57": {
+  "id": "57",
+  "type": "Ranking",
+  "pred": "Strunk & White",
+  "gt": "Strunk & White",
+  "cmp": {
+   "ok": true,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 43,
+  "latency": 2.6
+ },
+ "58": {
+  "id": "58",
+  "type": "Ranking",
+  "pred": "18719, 21295, 26139",
+  "gt": "[23819, 24216, 35748]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "lm": 36,
+  "latency": 2.9
+ },
+ "59": {
+  "id": "59",
+  "type": "Ranking",
+  "pred": "Michael Ballack, Fernando Llorente, John Terry",
+  "gt": "[\"Naldo\", \"Per Mertesacker\", \"Didier Drogba\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "lm": 10,
+  "latency": 1.3
+ },
+ "60": {
+  "id": "60",
+  "type": "Ranking",
+  "pred": "chl, gung",
+  "gt": "[\"Jeromy Anglim\", \"Glen_b\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 2.6
+ },
+ "106": {
+  "id": "106",
+  "type": "Ranking",
+  "pred": "whuber",
+  "gt": "whuber",
+  "cmp": {
+   "ok": true,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 0.6
+ },
+ "107": {
+  "id": "107",
+  "type": "Ranking",
+  "pred": "4945, 64710, 89457",
+  "gt": "[89457, 64710, 4945]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 1.1
+ },
+ "61": {
+  "id": "61",
+  "type": "Ranking",
+  "pred": "Simi Valley, La Crescenta, San Juan Capistrano",
+  "gt": "[\"Thousand Oaks\", \"Simi Valley\", \"Westlake Village\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.2,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "lm": 42,
+  "latency": 2.5
+ },
+ "62": {
+  "id": "62",
+  "type": "Ranking",
+  "pred": "Paramount, Temecula, Carmichael, Long Beach, Granada Hills",
+  "gt": "[\"Long Beach\", \"Paramount\", \"Granada Hills\", \"Temecula\", \"Carmichael\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 5,
+   "n_gt": 5
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 1.2
+ },
+ "63": {
+  "id": "63",
+  "type": "Ranking",
+  "pred": "Millennium High Alternative, Del Amigo High (Continuation), Rancho del Mar High (Continuation)",
+  "gt": "[\"Del Amigo High (Continuation)\", \"Rancho del Mar High (Continuation)\", \"Millennium High Alternative\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 0.8
+ },
+ "64": {
+  "id": "64",
+  "type": "Ranking",
+  "pred": "Los Angeles",
+  "gt": "Santa Clara",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 3,
+  "latency": 0.9
+ },
+ "65": {
+  "id": "65",
+  "type": "Ranking",
+  "pred": "Shaver Lake, Wawona",
+  "gt": "[\"Death Valley\", \"Shaver Lake\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.3333333333333333,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "valid": true,
+  "err": null,
+  "lm": 10,
+  "latency": 1.1
+ },
+ "952": {
+  "id": "952",
+  "type": "Ranking",
+  "pred": "Mercedes",
+  "gt": "Ferrari",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 0.5
+ },
+ "1000": {
+  "id": "1000",
+  "type": "Ranking",
+  "pred": "São Paulo, Mexico City, Austin, Abu Dhabi, Suzuka",
+  "gt": "[\"Mexico City\", \"Sao Paulo\", \"Abu Dhabi\", \"Austin\", \"Suzuka\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.6666666666666666,
+   "n_pred": 5,
+   "n_gt": 5
+  },
+  "valid": true,
+  "err": null,
+  "lm": 5,
+  "latency": 0.4
+ },
+ "81": {
+  "id": "81",
+  "type": "Aggregation",
+  "pred": "Based on the data, here's a summary of the qualities of the four schools:\n\n**Overview**\nAll four are public charter schools in California offering K-12 or high school programs, directly funded, with traditional educational operations. Three are active; one (Insight @ Los Angeles) is closed.\n\n**Academic Performance (SAT averages, 2012)**\n- **California Virtual Academy @ Los Angeles** (Active): Read 549, Math 502, Writing 521 — 23 of 35 test-takers scored ≥1500. Strongest reading score among the group.\n- **Capistrano Connections Academy** (Active): Read 537, Math 513, Writing 512 — 34 of 53 scored ≥1500. Highest math score and largest test-taking cohort.\n- **California Connections Academy @ Ripon** (Active): Read 542, Math 487, Writing 535 — 6 of 11 scored ≥1500. Highest writing score, but smallest cohort.\n- **Insight @ Los Angeles** (Closed): Read 453, Math 437, Writing 425 — 4 of 19 scored ≥1500. Lowest scores across all subjects by a wide margin.\n\n**Enrollment**\n- Capistrano Connections Academy: 269\n- California Virtual Academy @ LA: 284\n- California Connections Academy @ Ripon: 59\n- Insight @ LA: 25 (closed)\n\n**Key Distinctions**\n- **Capistrano Connections Academy** shows the most balanced and consistently strong performance with the largest tested population.\n- **California Virtual Academy @ LA** has the highest reading average and largest enrollment.\n- **California Connections Academy @ Ripon** has strong reading/writing but weaker math and a very small sample.\n- **Insight @ LA** performed substantially below the others and has since closed (June 2016).\n\n**Commonalities**\nAll are charter schools (Charter = 1.0), directly funded, traditional operations, non-magnet, and not flagged as virtual in the data field (though all are online-oriented academies by name/affiliation). Three are K-12 elementary-high combination; Insight @ LA served grades 9-12 only.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1887
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 0.5
+ },
+ "82": {
+  "id": "82",
+  "type": "Aggregation",
+  "pred": "## Summary of School Qualities\n\nAll seven schools are public, traditional 9–12 high schools in Riverside County, California, split between two districts: **Alvord Unified** (2 schools) and **Riverside Unified** (5 schools). All are active, non-charter, and offer grades 9–12.\n\n### Academic Performance (Average Test Scores)\n\n| School | District | Enrollment | Test Takers | Reading | Math | Writing | GE1500 |\n|---|---|---|---|---|---|---|---|\n| Martin Luther King Jr. High | Riverside Unified | 771 | 402 | **500** | **524** | **494** | **198** |\n| Polytechnic High | Riverside Unified | 615 | 306 | 489 | 484 | 477 | 129 |\n| La Sierra High | Alvord Unified | 700 | 298 | 473 | 478 | 458 | 103 |\n| John W. North High | Riverside Unified | 501 | 265 | 461 | 471 | 458 | 85 |\n| Arlington High | Riverside Unified | 467 | 221 | 449 | 453 | 445 | 53 |\n| Ramona High | Riverside Unified | 560 | 230 | 440 | 452 | 442 | 48 |\n| Norte Vista High | Alvord Unified | 490 | 210 | 439 | 450 | 432 | 47 |\n\n### Key Observations\n\n- **Top performer:** Martin Luther King Jr. High leads on every metric — highest reading (500), math (524), and writing (494) scores, and by far the most students scoring 1500+ (198, or ~49% of test takers).\n- **Second tier:** Polytechnic High is solidly second across all measures (~42% of test takers at 1500+).\n- **Middle:** La Sierra High and John W. North High perform similarly (~32–35% at 1500+), with La Sierra slightly ahead on scores.\n- **Lower tier:** Arlington, Ramona, and Norte Vista cluster at the bottom (~22–24% at 1500+), with Norte Vista having the lowest scores overall.\n- **Enrollment vs. performance:** School size doesn't track with performance — the largest school (MLK, 771) is the strongest, while mid-sized schools span the full range.\n- **Test participation:** Test takers represent roughly 43–52% of enrollment across schools, fairly",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1878
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.5
+ },
+ "85": {
+  "id": "85",
+  "type": "Aggregation",
+  "pred": "Based on the non-null titles, the common characteristics are:\n\n1. **All are questions or question-like prompts** — Most are phrased as direct questions (e.g., \"What statistical blogs would you recommend?\", \"How to annoy a statistical referee?\") or as noun phrases implying a request for guidance/opinion (e.g., \"Free statistical textbooks\", \"Choosing a bandwidth for kernel density estimators\").\n\n2. **All relate to statistics and data analysis** — Topics span Bayesian methods (eliciting priors, Metropolis-Hastings), teaching (correlation vs. causation), visualization (alternative graphics to handle bar plots), model diagnostics (post-fit residual analysis), computation (random numbers, multicore), and publishing/peer review (reviewing statistics in papers, annoying a referee).\n\n3. **They are practical/applied in nature** — They seek advice, recommendations, examples, or best practices rather than purely theoretical results.\n\n4. **They are short, informal titles** — Typical of forum/community question titles (e.g., Cross Validated-style), often ending with \"?\" or written as concise topic labels.\n\n5. **They cover a mix of methodological, pedagogical, and professional-practice concerns** — Suggesting a community of practicing statisticians/data scientists asking for shared wisdom.\n\nNote: The vast majority of entries are \"nan\" (missing), so the summary reflects only the ~12 valid titles.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1403
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.7
+ },
+ "86": {
+  "id": "86",
+  "type": "Aggregation",
+  "pred": "The badges in this dataset represent a mix of **knowledge-sharing, community participation, moderation, and long-term engagement** qualities. Here are the main qualities represented:\n\n- **Teaching and helping others**: Teacher, Enlightened, Good Answer, Nice Answer\n- **Asking good questions**: Student, Nice Question, Good Question, Popular Question, Notable Question, Famous Question, Favorite Question, Curious\n- **Writing and editing content**: Autobiographer, Editor, Strunk & White, Critic, Scholar, Self-Learner\n- **Community participation and discussion**: Supporter, Commentator, Talkative, Announcer, Convention, Quorum, Caucus, Constituent\n- **Moderation and site stewardship**: Organizer, Citizen Patrol, Custodian, Constable, Civic Duty, Suffrage\n- **Consistency and dedication over time**: Enthusiast, Fanatic, Yearling\n- **Recognition of high-quality contributions**: Nice Answer, Good Answer, Enlightened, Nice Question, Good Question\n- **Special achievements and milestones**: Beta, Precognitive, Altruist, Investor, Taxonomist, Synonymizer, Disciplined, r\n\nOverall, the badges reflect qualities such as **helpfulness, curiosity, writing skill, community involvement, responsibility, consistency, and recognition for quality contributions**.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1258
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 1.8
+ },
+ "87": {
+  "id": "87",
+  "type": "Aggregation",
+  "pred": "Based on the provided data, the average sentiment of the posts owned by csgillespie is **Positive**.\n\nAll posts have positive scores (ranging from 1 to 96), the user has a high reputation (6764) with far more upvotes (604) than downvotes (25), and the content is consistently helpful, constructive, and informative.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 315
+  },
+  "valid": true,
+  "err": null,
+  "lm": 7,
+  "latency": 8.7
+ },
+ "88": {
+  "id": "88",
+  "type": "Aggregation",
+  "pred": "Based on the provided data, the comments made by user \"A Lion\" (UserId 24) can be summarized by the following qualities:\n\n**1. Inquisitive and Clarification-Seeking**\nThe user frequently asks direct, technical questions to clarify statistical concepts and assumptions. Examples include asking about acceptable levels of kurtosis/skewness for normality and criteria for determining sufficient data points for interval measurement.\n\n**2. Constructive and Suggestive**\nRather than simply criticizing, the user offers alternative framings. For instance, they suggest focusing on \"pros and cons\" of projects instead of \"valuable,\" showing a preference for balanced, practical discussion.\n\n**3. Engaged in Technical Dialogue**\nThe user engages directly with other users (e.g., \"@drknexus\") and follows up on complex topics like measurement triangulation and construct scales, indicating active participation in substantive methodological debates.\n\n**4. Explanatory and Defensive of Their Reasoning**\nWhen clarifying their own example (about Bayesian vs. frequentist prediction), the user explains the intended point in detail, emphasizing the core takeaway (incorporating new data over time) rather than defending the crude example itself. This shows a focus on the underlying concept.\n\n**5. Concise and Focused**\nComments are generally short, direct, and to the point—no lengthy tangents or off-topic remarks.\n\n**6. Low-Scoring but Substantive**\nScores range from 0 to 2, suggesting the comments are not highly upvoted but remain relevant and on-topic within the discussion.\n\n**Overall:** The user's comments reflect a technically minded, question-driven contributor who seeks conceptual clarity, offers balanced suggestions, and engages in methodological debate with a focus on practical reasoning.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1794
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.8
+ },
+ "89": {
+  "id": "89",
+  "type": "Aggregation",
+  "pred": "The comments on this question (about how gentle boosting differs from AdaBoost) are a short exchange about the question's scope:\n\n1. **First comment (Id 193):** A user asks \"What other variants?\" and suggests tightening up the question to make it more specific — implying the original question was too broad or vague.\n\n2. **Second comment (Id 209):** Another user agrees, noting \"Right; it is just one variant among others.\"\n\n3. **Third comment (Id 217):** The question's author responds, \"OK, I'll ask for comparison to adaboost since that is perhaps the best known.\" — agreeing to narrow the question by comparing gentle boosting specifically to AdaBoost.\n\n4. **Fourth comment (Id 2942):** The author later asks another user (@kwak) to delete their comment and repost it as an answer so it can be accepted — indicating a helpful explanation was left in a comment rather than as a formal answer.\n\n**Summary:** The comment thread is a brief meta-discussion in which commenters encourage the author to make the question more specific, the author agrees to focus the comparison on AdaBoost, and later requests that a useful comment be converted into an acceptable answer.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1169
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.9
+ },
+ "90": {
+  "id": "90",
+  "type": "Aggregation",
+  "pred": "Based on the comments provided, the main issues discussed are:\n\n1.  **Clarity and Accessibility in Statistics:** A recurring theme is the need for clear, \"plain English\" explanations of statistical concepts. The commenter repeatedly criticizes answers that are \"unclear,\" \"rambling, symbolic messes,\" or rely on \"wikipedia cut and paste,\" arguing that the ability to explain a concept simply demonstrates a deeper understanding. They advocate for questions and answers that are accessible to a layman.\n\n2.  **Scope of the Forum (Stats Software):** There is a debate about whether questions about statistical software should be allowed on the platform. The commenter strongly argues that they should be included, noting the prevalence of R questions and stating that \"stat software questions have to go somewhere.\" They suggest that if the community doesn't answer them, a separate site might be needed.\n\n3.  **Quality of Book Recommendations:** The commenter questions the quality of certain book recommendations based on their lack of reviews on Amazon, suggesting that a low number of reviews might indicate the book is not \"particularly good\" or a \"big seller.\"\n\n4.  **Historical Accuracy in Statistics:** Several comments involve correcting or debating historical facts in statistics. This includes:\n    *   Attributing the invention of portfolio theory to Markowitz.\n    *   Discussing whether discriminant analysis or logistic regression was invented first.\n    *   Debating who \"invented\" correlation (Galton vs. others).\n    *   Questioning what qualifies someone as a \"statistician\" versus a mathematician who contributed to the field.\n    *   Mentioning the eugenicist beliefs of early statisticians like Pearson and Fisher.\n\n5.  **Statistical Terminology and Concepts:** The comments also touch on clarifying specific statistical concepts, such as:\n    *   The difference between a covariance matrix and a correlation matrix.\n    *   The definition of a statistical model (a mathematical model with an error term).\n    *   The relationship between probability and proportion.\n    *   The use of cross-validation and the meaninglessness of p-values in certain contexts.\n\n6.  **Community and Moderation:** A few comments are meta-commentary on the community itself, such as welcoming a new user, noting the value of \"layman\" questions on the site, and making a joke about the site's searchability.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 2406
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 3.2
+ },
+ "91": {
+  "id": "91",
+  "type": "Aggregation",
+  "pred": "The comments on this post are brief and mostly administrative:\n\n1. **Comment 1 (by the post author, UserId 890):** Thanks csgillespie for adding the python tag, noting they wanted to add it themselves but couldn't as a new user.\n\n2. **Comment 2 (by UserId 8, presumably csgillespie):** A simple \"You're welcome!\" reply.\n\n3. **Comment 3 (by UserId 9007):** A heads-up about a new Python stats subreddit (r/pystats) that was gaining traction, shared in December 2013.\n\nIn short, the comments contain no substantive discussion of the actual question—just tag-related courtesy exchanges and a pointer to an external resource.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 621
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.6
+ },
+ "92": {
+  "id": "92",
+  "type": "Aggregation",
+  "pred": "Based on the provided data, here are the track characteristics:\n\n- **Three German circuits** are listed: Hockenheimring, Nürburgring, and AVUS.\n- **Locations:** Hockenheim (Hockenheimring), Nürburg (Nürburgring), and Berlin (AVUS).\n- **Coordinates:**\n  - Hockenheimring: 49.3278°N, 8.56583°E\n  - Nürburgring: 50.3356°N, 6.9475°E\n  - AVUS: 52.4806°N, 13.2514°E\n- **Altitude:** Not available (`nan`) for all three.\n- **Identifiers:** circuitIds 10, 20, and 61; refs `hockenheimring`, `nurburgring`, and `avus`.\n- **Wikipedia URLs** are provided for each.\n\nNote: The dataset contains only metadata (names, locations, coordinates, IDs, URLs) — no information on track length, layout, corners, or surface type is included.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 717
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 0.9
+ },
+ "93": {
+  "id": "93",
+  "type": "Aggregation",
+  "pred": "Based on the provided data, here's a summary of the track characteristics:\n\n**Overview**\n- **6 circuits**, all located in **Spain**.\n- Data includes circuit ID, reference name, official name, location, country, GPS coordinates (lat/lng), and a Wikipedia URL.\n- **Altitude (`alt`) is missing (`nan`) for all circuits.**\n\n**Circuit List**\n\n| Circuit | Location | Coordinates |\n|---|---|---|\n| Circuit de Barcelona-Catalunya | Montmeló | 41.57, 2.26111 |\n| Valencia Street Circuit | Valencia | 39.4589, -0.331667 |\n| Circuito de Jerez | Jerez de la Frontera | 36.7083, -6.03417 |\n| Jarama | Madrid | 40.6171, -3.58558 |\n| Montjuïc | Barcelona | 41.3664, 2.15167 |\n| Circuit de Pedralbes | Barcelona | 41.3903, 2.11667 |\n\n**Geographic Distribution**\n- **Barcelona** hosts two circuits (Montjuïc and Pedralbes), plus Montmeló (Barcelona-Catalunya) is in the Barcelona metropolitan area — making Catalonia the densest cluster (3 of 6).\n- **Madrid** (Jarama) and **Valencia** are the other major urban locations.\n- **Jerez de la Frontera** is the southernmost circuit (lat 36.71).\n- Longitude spans from **-6.03** (Jerez, west) to **+2.26** (Catalunya, east).\n\n**Track Types (inferred from names)**\n- **Permanent circuits:** Barcelona-Catalunya, Jerez, Jarama, Pedralbes.\n- **Street circuits:** Valencia Street Circuit, Montjuïc (park/street circuit).\n\n**Data Quality Notes**\n- All records are complete except **altitude**, which is `nan` across the board.\n- Coordinates are provided as strings; no elevation or track-length data is included in this dataset.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1551
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 1.9
+ },
+ "94": {
+  "id": "94",
+  "type": "Aggregation",
+  "pred": "Based on the data provided, here is information about the races:\n\n## Circuit Information\n\n**Sepang International Circuit**\n- **Location:** Kuala Lumpur, Malaysia\n- **Coordinates:** 2.76083°N, 101.738°E\n- **Wikipedia:** http://en.wikipedia.org/wiki/Sepang_International_Circuit\n\n## Race History: Malaysian Grand Prix\n\nThe data covers **19 races** held at Sepang International Circuit from **1999 to 2017**.\n\n| Year | Round | Date | Time |\n|------|-------|------|------|\n| 2017 | 15 | 2017-10-01 | 07:00:00 |\n| 2016 | 16 | 2016-10-02 | 07:00:00 |\n| 2015 | 2 | 2015-03-29 | 07:00:00 |\n| 2014 | 2 | 2014-03-30 | 08:00:00 |\n| 2013 | 2 | 2013-03-24 | 08:00:00 |\n| 2012 | 2 | 2012-03-25 | 08:00:00 |\n| 2011 | 2 | 2011-04-10 | 08:00:00 |\n| 2010 | 3 | 2010-04-04 | 08:00:00 |\n| 2009 | 2 | 2009-04-05 | 09:00:00 |\n| 2008 | 2 | 2008-03-23 | 07:00:00 |\n| 2007 | 2 | 2007-04-08 | 07:00:00 |\n| 2006 | 2 | 2006-03-19 | 15:00:00 |\n| 2005 | 2 | 2005-03-20 | 15:00:00 |\n| 2004 | 2 | 2004-03-21 | — |\n| 2003 | 2 | 2003-03-23 | — |\n| 2002 | 2 | 2002-03-17 | — |\n| 2001 | 2 | 2001-03-18 | — |\n| 2000 | 17 | 2000-10-22 | — |\n| 1999 |",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1111
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 1.4
+ },
+ "95": {
+  "id": "95",
+  "type": "Aggregation",
+  "pred": "Based on the race data, here's a summary of the drivers' qualities:\n\n**Top Performers**\n- **Lewis Hamilton** – Won from pole position, led the most laps, and set a competitive fastest lap (rank 5). Dominant, consistent, and error-free.\n- **Sergio Pérez** – The standout overperformer: started 12th and finished 2nd, with the second-fastest lap of the race. Excellent race pace and overtaking ability.\n- **Fernando Alonso** – Gained 7 positions (10th to 3rd), showing strong race craft and consistency.\n- **Nico Rosberg** – Set the fastest lap of the race (rank 1) but could only recover to 7th from 6th on the grid; strong single-lap pace but limited race progress.\n- **Michael Schumacher** – Consistent points finish (6th) with the third-fastest lap, showing strong pace.\n\n**Solid Points Finishers**\n- **Felipe Massa** (4th), **Kimi Räikkönen** (5th), **Paul di Resta** (8th), **Kamui Kobayashi** (9th), and **Bruno Senna** (10th) all delivered steady, points-scoring drives with respectable lap times.\n\n**Notable Underperformers / Incidents**\n- **Sebastian Vettel** – Started 5th but finished 22nd (classified), completing only 47 laps; a poor result despite a top-10 fastest lap.\n- **Jenson Button** – Started 2nd but retired after 32 laps; a major disappointment from a front-row start.\n- **Mark Webber** – Started 11th, finished 20th, and was classified with a status indicating retirement; weak weekend.\n- **Jean-Éric Vergne** – Retired after just 8 laps with the slowest fastest lap of the field.\n- **Nico Hülkenberg** – Started last (24th) and finished 21st, though he showed decent pace (6th-fastest lap).\n\n**Midfield / Backmarkers**\n- **Pastor Maldonado** – Gained 11 places (22nd to 11th) with the fourth-fastest lap; strong recovery drive.\n- **Daniel Ricciardo**, **Jérôme d'Ambrosio**, **Vitaly Petrov**, **Heikki Kovalainen**, **Charles Pic**,",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1857
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.3
+ },
+ "96": {
+  "id": "96",
+  "type": "Aggregation",
+  "pred": "The Monsanto Park Circuit is a street circuit located in Lisbon, Portugal. It is situated at approximately 38.72°N, 9.20°W. The circuit is known for hosting the Portuguese Grand Prix in the late 1950s. As a park/street circuit, it features public roads closed for racing, typically characterized by narrow sections, limited run-off areas, and minimal safety barriers compared to purpose-built racetracks.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 404
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 0.7
+ },
+ "97": {
+  "id": "97",
+  "type": "Aggregation",
+  "pred": "Based on the provided data, here is a summary of the track characteristics:\n\n**Overview**\nThe dataset lists 11 racing circuits located in the United States. All entries share the same country (\"USA\") and have no altitude data (\"nan\"). The circuits span a wide geographic range, from California to New Jersey, and represent a mix of permanent raceways, street circuits, and temporary facilities.\n\n**Track Types**\n- **Permanent raceways (4):** Indianapolis Motor Speedway, Watkins Glen, Riverside International Raceway, Sebring International Raceway, and Circuit of the Americas (5 if counting COTA as a modern permanent facility).\n- **Street circuits (4):** Phoenix Street Circuit, Detroit Street Circuit, Las Vegas Street Circuit, and Port Imperial Street Circuit.\n- **Temporary/other facilities (2):** Fair Park (Dallas) and Long Beach (a temporary street course).\n\n**Geographic Distribution**\n- **West Coast:** Long Beach, Riverside (California), Las Vegas (Nevada)\n- **Southwest/South:** Phoenix (Arizona), Dallas (Texas), Austin (Texas), Sebring (Florida)\n- **Midwest:** Indianapolis (Indiana), Detroit (Michigan)\n- **Northeast:** Watkins Glen (New York), Port Imperial (New Jersey)\n\n**Notable Characteristics**\n- **Indianapolis Motor Speedway** is the most famous oval in the dataset and the only dedicated superspeedway listed.\n- **Circuit of the Americas** is the only modern purpose-built F1-grade road course in the set.\n- **Watkins Glen** and **Sebring** are historic permanent road courses with long racing traditions.\n- **Long Beach** is a classic temporary street circuit with a long F1 and IndyCar history.\n- **Detroit, Phoenix, Las Vegas, and Port Imperial** are urban street circuits, typically characterized by tight layouts, walls close to the track, and low grip.\n- **Riverside** and **Fair Park** are historic venues no longer in active use for major series.\n\n**Data Limitations**\n- No altitude, track length, corner count, or direction data is provided, so characteristics like elevation change, number of turns, and lap length cannot be determined from this dataset alone.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 2094
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.2
+ },
+ "99": {
+  "id": "99",
+  "type": "Aggregation",
+  "pred": "# Summary of Constructors\n\nThe dataset contains **11 Formula 1 constructors**, all of **French nationality**. Each record represents a single race result entry for that constructor.\n\n## Constructor Details\n\n| Constructor | Ref | Wikipedia Page |\n|---|---|---|\n| Renault | renault | Renault F1 |\n| Prost | prost | Prost Grand Prix |\n| Ligier | ligier | Ligier |\n| Larrousse | larrousse | Larrousse |\n| AGS | ags | Automobiles Gonfaronnaises Sportives |\n| Martini | martini | Martini (cars) |\n| Matra | matra | Matra |\n| Gordini | gordini | Gordini |\n| Simca | simca | Simca |\n| Talbot-Lago | lago | Talbot-Lago |\n| Matra-Ford | matra-ford | Matra |\n\n## Performance Highlights\n\n- **Best result:** Matra-Ford finished **1st** (9 points) at race 656, completing 80 laps in 1:50:39.1 — the only win and only fastest recorded time in the set.\n- **Other points finishes:**\n  - Renault — 4th (5 points), fastest lap 1:28.603 at 215.464 km/h\n  - Gordini — 5th (2 points)\n- **Non-points finishes:** Prost (9th), Ligier (7th), Larrousse (9th), AGS (8th), Martini (9th), Matra (15th), Talbot-Lago (6th) — all scored 0 points.\n- **Retirement:** Simca is the only DNF, marked \"R\" (status 5) after 52 laps, though classified 9th.\n\n## Notable Observations\n\n- **Grid positions** range from 4th (Matra-Ford) to 22nd (AGS).\n- **Laps completed** range from 52 (Simca, retired) to 93 (Gordini).\n- Most entries have missing (`nan`) time, fastest lap, and speed data — only Renault and Matra-Ford have complete timing information.\n- **Status IDs** vary (1 = finished, 5 = retired, 11–17 = various classified/other statuses), indicating different race outcomes.\n- The constructors span F1 history from early eras (Talbot-Lago, Gordini, Simca) through the 1990s (Pro",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1741
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.2
+ },
+ "100": {
+  "id": "100",
+  "type": "Aggregation",
+  "pred": "Based on the provided data, here's a summary of the track characteristics:\n\n**Three Italian circuits are listed:**\n\n1. **Autodromo Nazionale di Monza** (Monza, Italy)\n   - Coordinates: 45.6156°N, 9.28111°E\n   - The legendary \"Temple of Speed\" — a high-speed circuit featuring long straights and fast corners, famously hosting the Italian Grand Prix.\n\n2. **Autodromo Enzo e Dino Ferrari** (Imola, Italy)\n   - Coordinates: 44.3439°N, 11.7167°E\n   - A historic circuit named after Enzo Ferrari and his son Dino; a technical, flowing track that has hosted Formula 1 (including the San Marino Grand Prix and the Emilia Romagna Grand Prix).\n\n3. **Pescara Circuit** (Pescara, Italy)\n   - Coordinates: 42.475°N, 14.1508°E\n   - A historic, very long road course (over 25 km) used in the 1950s; notable for being one of the longest circuits ever used in Formula 1.\n\n**Common characteristics:**\n- All three are located in **Italy**\n- All are **historic motorsport venues** with Formula 1 heritage\n- Latitude range: ~42.5°N to ~45.6°N (northern/central Italy)\n- Longitude range: ~9.3°E to ~14.2°E\n- Altitude data is unavailable (\"nan\") for all three\n\n**Note:** The dataset only provides location metadata — no track length, corner count, direction, or surface details are included.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1269
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 1.7
+ },
+ "101": {
+  "id": "101",
+  "type": "Aggregation",
+  "pred": "## Summary of Player Attributes\n\nThe dataset contains **8 elite football players** with FIFA-style attribute ratings. Here's a breakdown:\n\n### Basic Profile\n| Player | Birth Year | Height (cm) | Weight (lbs) | Foot | Overall | Potential |\n|---|---|---|---|---|---|---|\n| Cristiano Ronaldo | 1985 | 185.4 | 176 | Right | 89 | 94 |\n| Gianluigi Buffon | 1978 | 193.0 | 201 | Right | 90 | 93 |\n| Iker Casillas | 1981 | 185.4 | 185 | Left | 89 | 92 |\n| Julio Cesar | 1979 | 185.4 | 174 | Left | 89 | 90 |\n| Kaka | 1982 | 185.4 | 183 | Right | 89 | 93 |\n| Lionel Messi | 1987 | 170.2 | 159 | Left | 90 | 95 |\n| Wayne Rooney | 1985 | 175.3 | 183 | Right | 89 | 92 |\n| Zlatan Ibrahimovic | 1981 | 195.6 | 209 | Right | 89 | 94 |\n\n### Key Observations by Role\n\n**Goalkeepers (Buffon, Casillas, Julio Cesar):**\n- Dominant in GK-specific stats: diving (90–93), handling (87–92), positioning (89–94), reflexes (91–94)\n- Very low outfield attributes (finishing, dribbling, tackling mostly <30)\n- Buffon is tallest (193 cm) and heaviest (201 lbs); all three have medium work rates\n\n**Attacking Outfield Players (Ronaldo, Messi, Kaka, Rooney, Ibrahimovic):**\n- Elite in dribbling (86–97), ball control (92–96), finishing (89–94), and acceleration (82–94)\n- **Messi** stands out: highest dribbling (97), agility (96), ball control (96), and potential (95); smallest player (170 cm, 159 lbs)\n- **Ronaldo** is the most balanced athlete: top sprint speed (94), acceleration (93), shot power (93), jumping (91)\n- **Rooney** is the most complete/two-way: high defensive work rate, aggression (94), interceptions (84), stamina (87), strength (",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1621
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.9
+ },
+ "102": {
+  "id": "102",
+  "type": "Aggregation",
+  "pred": "# Common Characteristics of the Players\n\nBased on the data provided for these 8 players (Di Natale, Tevez, Milito, Torres, Totti, Messi, Thiago Alcantara, Rooney, Ibrahimovic), here are the shared traits:\n\n## Positional & Role Profile\n- **All are attacking players** (forwards/second strikers/attacking midfielders) — evidenced by very high finishing, positioning, and ball control, paired with very low defensive stats.\n- **All have low defensive work rates** (low or medium) except Tevez and Rooney (high), and all show minimal tackling/marking ability.\n\n## Technical Attributes (consistently high across all)\n- **Finishing**: 69–97 (most 85+)\n- **Volleys**: 88–92 (remarkably consistent — nearly all 88–90)\n- **Ball control**: 84–96\n- **Dribbling**: 88–97\n- **Positioning**: 81–93\n- **Penalties**: 75–91\n- **Short passing**: 79–92\n\n## Physical/Attacking Profile\n- **Preferred foot**: 7 of 8 are right-footed (only Messi is left-footed)\n- **Attacking work rate**: high or medium for all\n- **Acceleration**: 74–96 (generally strong)\n- **Agility**: 80–94\n- **Stamina**: 69–90\n\n## Weaknesses (shared)\n- **Marking**: 21–49 (very low)\n- **Standing tackle**: 20–58 (low)\n- **Sliding tackle**: 20–59 (low)\n- **Goalkeeping stats**: all near-minimum (6–23 range for most GK attributes)\n- **Heading accuracy**: relatively modest (58–86), lower than their foot skills\n\n## Summary\nThese are **elite attacking forwards/strikers** characterized by exceptional finishing, dribbling, ball control, and volleying ability, strong acceleration and positioning, but very poor defensive and goalkeeping attributes. They are almost all right-footed, attack-minded (high/medium attacking work rate), and rely on technical skill and movement rather than physical defending.",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1751
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.7
+ },
+ "103": {
+  "id": "103",
+  "type": "Aggregation",
+  "pred": "# Player Attributes Summary\n\nThe dataset contains **10 players** with FIFA-style attribute ratings. Here's a breakdown:\n\n## Player Profiles\n\n| Player | Position Type | Overall | Potential | Height (cm) | Weight (lbs) | Foot |\n|--------|--------------|---------|-----------|-------------|--------------|------|\n| Tim Wiese | Goalkeeper | 68 | 68 | 193 | 243 | Right |\n| Kristof van Hout | Goalkeeper | 67 | 67 | 208 | 243 | Right |\n| Jeroen Verhoeven | Goalkeeper | 65 | 65 | 198 | 227 | Right |\n| Ishmael Miller | Forward | 63 | 63 | 193 | 225 | Left |\n| Cassio | Goalkeeper | 77 | 81 | 196 | 220 | Left |\n| Christopher Samba | Defender | 77 | 77 | 193 | 220 | Right |\n| Marcus Hahnemann | Goalkeeper | 65 | 65 | 191 | 220 | Right |\n| Lars Unnerstall | Goalkeeper | 72 | 74 | 198 | 220 | Right |\n| Wojciech Kaczmarek | Goalkeeper | 64 | 64 | 201 | 218 | Right |\n| Abdoulaye Faye | Defender | 67 | 67 | 188 | 218 | Right |\n\n## Key Observations\n\n**Positional split:** 7 goalkeepers, 2 defenders (Samba, Faye), 1 forward (Miller)\n\n**Goalkeeper attributes (dominant group):**\n- **Best GK:** Cassio (77 overall, 81 potential) — gk_diving 80, gk_handling 75, gk_reflexes 76\n- **Strong reflexes:** Wiese (75), Unnerstall (75), Cassio (76)\n- **Weakest GK:** Kaczmarek (64 overall)\n- GK outfield stats are uniformly low (crossing, finishing, dribbling mostly 10–30), as expected\n\n**Outfield players:**\n- **Christopher Samba (CB):** Elite physicality — strength 96, aggression 88, heading 87, marking/tackling 78–80; very slow (acceleration/sprint 30)\n- **Abdoulaye Faye (CB):** Strong defender — strength 84, aggression",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1610
+  },
+  "valid": true,
+  "err": null,
+  "lm": 1,
+  "latency": 2.4
+ }
+}
