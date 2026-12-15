@@ -81,3 +81,11 @@ export TAG_MODEL=deepseek-chat
 - No outbound access to GitHub (times out); pypi works via mirrors.aliyun.com.
 - Files here are ASCII only: the local edit pipeline (PowerShell -> ssh) drops
   non-ASCII characters, so all comments/docstrings are English.
+
+
+## Documentation
+
+- `RESULTS.md` - every number we produced, arm by arm
+- `ANALYSIS.md` - why automatic TAG started behind Text2SQL and hand-written,
+  why original-question Text2SQL wins, and what each improvement bought
+- `results/` - per-query records for every arm (predictions, gold, calls, errors)
