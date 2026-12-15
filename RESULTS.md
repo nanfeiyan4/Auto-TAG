@@ -172,3 +172,32 @@ the remaining failures are structural and definitional: the planner still ranks
 before filtering (q1: `sort -> limit 1 -> join -> filter`, empty result) and its
 resolved sets are broader than the annotator's (e.g. Bay Area counties -> 74 vs
 gold 54). Writing knowledge as constants is necessary but not sufficient.
+
+
+## Raw-SQL IR operator
+
+Added a `sql` source node to the IR (`{"op":"sql","params":{"sql":"SELECT ..."}}`).
+I can be mixed with the other operators downstream (e.g. sql -> sem_filter ->
+output). Plans containing a `sql` node are checked structurally (check_loose)
+rather than column-wise, because the output schema is not known statically.
+Planner prompt exposes the operator behind `--sql-op`.
+
+Run: `--materialize --sql-op`, deepseek-chat, all 80 queries.
+
+| method | non-agg EM | Match | Comparison | Ranking | Knowledge | Reasoning | calls/query | valid |
+|---|---|---|---|---|---|---|---|---|
+| auto (v3) | 0.183 | 0.350 | 0.100 | 0.100 | 0.175 | 0.200 | 901 | 0.988 |
+| auto + materialize (km) | 0.200 | 0.400 | 0.100 | 0.100 | 0.225 | 0.150 | 223 | 0.975 |
+| **auto + materialize + sql op** | **0.317** | 0.450 | 0.400 | 0.100 | 0.400 | 0.150 | **129** | **1.000** |
+| Text2SQL (rewrite) | 0.217 | 0.200 | 0.400 | 0.050 | 0.300 | 0.050 | 1 | 0.838 |
+| expert hand-written | 0.517 | 0.500 | 0.900 | 0.150 | 0.625 | 0.300 | 18 | 1.000 |
+
+Paired bootstrap (n=60, 2000x):
+- sqlop - km: +0.117, 95% CI [+0.033, +0.217]
+- sqlop - Text2SQL(rewrite): +0.100, 95% CI [0.000, +0.200] (borderline)
+- sqlop - hand-written: -0.200, 95% CI [-0.333, -0.067]
+
+55/80 plans use a sql node (62 sql nodes in total across all plans; 80 output,
+41 scan, 32 filter, 20 sem_topk, 13 sem_map, 10 sem_filter, 15 join, ...).
+The improvement is concentrated in Comparison (0.100 -> 0.400) and Knowledge
+(0.225 -> 0.400). Ranking is unchanged at 0.100.

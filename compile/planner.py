@@ -5,7 +5,7 @@ import json
 import re
 
 from ir.ops import SPECS
-from ir.typeck import check
+from ir.typeck import check, check_loose
 
 OPS_DOC = """ops (params are mandatory unless marked ?):
 scan      {table}
@@ -23,6 +23,18 @@ sem_topk  {criterion:"<natural language>", columns:[col], k}
 sem_map   {instruction:"<task>", columns:[col], out:"<new_col>"}
 sem_agg   {instruction:"<task>", columns:[col], method?:"single"}
 output    {col?, as?:"scalar"|"list"|"text"}"""
+
+SQL_OP_DOC = """
+sql       {sql:"SELECT ..."}     raw SQLite SELECT, a source node (no inputs).
+          Use when the whole retrieval is expressible as SQL; knowledge constants
+          may be inlined as literals."""
+SQL_OP_RULE = """
+10. RAW SQL OPTION. You may emit a source node of op "sql" with a complete
+    SQLite SELECT statement, and then (optionally) continue with IR operators
+    such as sem_filter / sem_topk / output. Prefer sql when the retrieval is
+    purely relational (joins, filters, IN lists from world knowledge, grouping).
+    Prefer scan+ops when you need several semantic operators. Column names of
+    a sql node are whatever your SELECT produces."""
 
 KNOWLEDGE_RULE = """
 9. KNOWLEDGE MATERIALIZATION (IMPORTANT). For facts that are NOT in the database
@@ -84,11 +96,13 @@ EXAMPLES = [
 ]
 
 
-def make_prompt(nl, catalog, profile=None, examples=None, materialize=False):
+def make_prompt(nl, catalog, profile=None, examples=None, materialize=False,
+                sql_op=False):
     schema = profile if profile else schema_block(catalog)
-    rules = RULES + (KNOWLEDGE_RULE if materialize else "")
+    rules = RULES + (KNOWLEDGE_RULE if materialize else "") + (SQL_OP_RULE if sql_op else "")
+    ops = OPS_DOC + (SQL_OP_DOC if sql_op else "")
     parts = ["Tables (column types and sampled values):", schema, "",
-             "Available operators:", OPS_DOC, "", rules, ""]
+             "Available operators:", ops, "", rules, ""]
     for q, plan in (examples if examples is not None else EXAMPLES):
         parts.append("Question: %s\nPlan: %s" % (q, json.dumps(plan, ensure_ascii=False)))
         parts.append("")
@@ -120,8 +134,8 @@ def parse_plan(raw):
 
 
 def plan_with_llm(nl, catalog, llm, max_repair=1, verbose=False, profile=None,
-                  examples=None, materialize=False):
-    prompt = make_prompt(nl, catalog, profile, examples, materialize)
+                  examples=None, materialize=False, sql_op=False):
+    prompt = make_prompt(nl, catalog, profile, examples, materialize, sql_op)
     history = []
     for attempt in range(max_repair + 1):
         raw = llm.complete(prompt, system=planner_system(), max_tokens=900)
@@ -130,7 +144,10 @@ def plan_with_llm(nl, catalog, llm, max_repair=1, verbose=False, profile=None,
             history.append({"attempt": attempt + 1, "parse_error": err, "raw": raw[:200]})
             prompt = prompt + "\n\nYour previous output was invalid (%s). Return JSON only." % err
             continue
-        errors, info = check(plan, catalog)
+        if any(n["op"] == "sql" for n in plan["nodes"]):
+            errors, info = check_loose(plan, catalog)
+        else:
+            errors, info = check(plan, catalog)
         history.append({"attempt": attempt + 1, "parse_error": None, "static_errors": errors})
         if not errors:
             return plan, {"attempts": attempt + 1, "history": history, "info": info}

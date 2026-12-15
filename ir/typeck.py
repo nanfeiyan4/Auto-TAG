@@ -118,3 +118,31 @@ def check(plan, catalog):
         "nodes": len(plan["nodes"]),
     }
     return errors, info
+
+
+def check_loose(plan, catalog):
+    """Structural check only: used when a plan contains a raw `sql` node, whose
+    output columns cannot be known statically."""
+    errors = []
+    seen = []
+    for n in plan["nodes"]:
+        nid, op = n["id"], n["op"]
+        p = n.get("params", {})
+        ins = n.get("inputs", [])
+        spec = SPECS.get(op)
+        if spec is None:
+            errors.append("%s: unknown op %r" % (nid, op))
+            seen.append(nid)
+            continue
+        for r in spec["required"]:
+            if r not in p:
+                errors.append("%s: missing param %r" % (nid, r))
+        for i in ins:
+            if i not in seen:
+                errors.append("%s: input %r not defined before" % (nid, i))
+        if len(ins) < spec.get("inputs", 0):
+            errors.append("%s: needs %d inputs, got %d" % (nid, spec.get("inputs", 0), len(ins)))
+        seen.append(nid)
+    info = {"semantic_ops": sum(1 for n in plan["nodes"] if n["op"] in SEMANTIC_OPS),
+            "nodes": len(plan["nodes"])}
+    return errors, info

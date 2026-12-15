@@ -102,6 +102,8 @@ def _exec_node(n, results, ctx):
     p = n.get("params", {})
     src = results[n["inputs"][0]] if n.get("inputs") else None
 
+    if op == "sql":
+        return pd.read_sql_query(p["sql"], ctx.conn)
     if op == "scan":
         return ctx.table(p["table"])
     if op == "filter":

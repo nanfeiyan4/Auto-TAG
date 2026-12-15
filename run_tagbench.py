@@ -15,7 +15,7 @@ from eval import profiler, tagbench as tb
 from eval.harness import _py
 from exec.engine import Ctx
 from ir import optimize as optmod
-from ir.typeck import check
+from ir.typeck import check, check_loose
 from llm import env as envmod
 from llm.client import BudgetClient, BudgetExceeded, CachedClient, OpenAIClient
 
@@ -32,6 +32,7 @@ def main():
     ap.add_argument("--optimize", action="store_true")
     ap.add_argument("--fewshot", action="store_true")
     ap.add_argument("--materialize", action="store_true")
+    ap.add_argument("--sql-op", action="store_true")
     a = ap.parse_args()
 
     envmod.load_env()
@@ -81,7 +82,8 @@ def main():
                                               max_repair=a.max_repair,
                                               profile=profs[q["db"]],
                                               examples=(exm.pick(q) or None) if a.fewshot else None,
-                                              materialize=a.materialize)
+                                              materialize=a.materialize,
+                                              sql_op=a.sql_op)
         except BudgetExceeded:
             plan, rep = None, {"attempts": 0, "history": []}
         pred, err, sem, applied = None, None, 0, []

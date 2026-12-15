@@ -7,6 +7,7 @@ SEMANTIC_OPS = {"sem_filter", "sem_map", "sem_topk", "sem_agg", "sem_join"}
 
 SPECS = {
     "scan":        {"required": ["table"]},
+    "sql":         {"required": ["sql"]},
     "filter":      {"required": ["where"], "inputs": 1},
     "project":     {"required": ["columns"], "inputs": 1},
     "join":        {"required": ["on"], "inputs": 1},   # right table OR right_ref node

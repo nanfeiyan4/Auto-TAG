@@ -1,0 +1,479 @@
+{
+ "0": [
+  "sql",
+  "sem_filter",
+  "sql",
+  "output"
+ ],
+ "1": [
+  "sql",
+  "output"
+ ],
+ "3": [
+  "sql",
+  "output"
+ ],
+ "4": [
+  "sql",
+  "output"
+ ],
+ "5": [
+  "scan",
+  "project",
+  "sem_filter",
+  "sem_map",
+  "sql",
+  "output"
+ ],
+ "6": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "filter",
+  "sem_filter",
+  "count",
+  "output"
+ ],
+ "8": [
+  "scan",
+  "filter",
+  "sem_filter",
+  "count",
+  "output"
+ ],
+ "10": [
+  "scan",
+  "filter",
+  "sem_filter",
+  "count",
+  "output"
+ ],
+ "11": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "project",
+  "output"
+ ],
+ "13": [
+  "sql",
+  "output"
+ ],
+ "16": [
+  "sql",
+  "output"
+ ],
+ "18": [
+  "sql",
+  "output"
+ ],
+ "19": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "project",
+  "output"
+ ],
+ "20": [
+  "sql",
+  "output"
+ ],
+ "21": [
+  "sql",
+  "join",
+  "project",
+  "sem_topk",
+  "output"
+ ],
+ "24": [
+  "sql",
+  "output"
+ ],
+ "108": [
+  "scan",
+  "filter",
+  "join",
+  "sem_filter",
+  "count",
+  "output"
+ ],
+ "109": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "scan",
+  "join",
+  "filter",
+  "distinct",
+  "sem_map",
+  "output"
+ ],
+ "110": [
+  "sql",
+  "sql",
+  "sql",
+  "sem_filter",
+  "project",
+  "output"
+ ],
+ "111": [
+  "sql",
+  "sem_filter",
+  "count",
+  "output"
+ ],
+ "25": [
+  "sql",
+  "output"
+ ],
+ "27": [
+  "sql",
+  "output"
+ ],
+ "29": [
+  "sql",
+  "output"
+ ],
+ "30": [
+  "sql",
+  "sql",
+  "output"
+ ],
+ "33": [
+  "sql",
+  "count",
+  "output"
+ ],
+ "35": [
+  "sql",
+  "output"
+ ],
+ "36": [
+  "sql",
+  "sql",
+  "output"
+ ],
+ "37": [
+  "sql",
+  "output"
+ ],
+ "38": [
+  "sql",
+  "sql",
+  "filter",
+  "count",
+  "output"
+ ],
+ "39": [
+  "sql",
+  "output"
+ ],
+ "40": [
+  "sql",
+  "output"
+ ],
+ "41": [
+  "sql",
+  "output"
+ ],
+ "42": [
+  "scan",
+  "filter",
+  "sql",
+  "output"
+ ],
+ "43": [
+  "sql",
+  "filter",
+  "count",
+  "output"
+ ],
+ "44": [
+  "scan",
+  "filter",
+  "project",
+  "output"
+ ],
+ "45": [
+  "scan",
+  "filter",
+  "count",
+  "output"
+ ],
+ "46": [
+  "scan",
+  "filter",
+  "project",
+  "sort",
+  "limit",
+  "output"
+ ],
+ "47": [
+  "scan",
+  "scan",
+  "join",
+  "filter",
+  "count",
+  "output"
+ ],
+ "48": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "49": [
+  "sql",
+  "sql",
+  "output"
+ ],
+ "50": [
+  "scan",
+  "filter",
+  "scan",
+  "filter",
+  "join",
+  "sem_topk",
+  "output"
+ ],
+ "51": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "52": [
+  "scan",
+  "filter",
+  "sem_filter",
+  "group_count",
+  "sort",
+  "limit",
+  "project",
+  "output"
+ ],
+ "53": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "54": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "55": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "56": [
+  "scan",
+  "filter",
+  "scan",
+  "filter",
+  "join",
+  "sem_topk",
+  "project",
+  "output"
+ ],
+ "57": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "58": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "sem_topk",
+  "project",
+  "output"
+ ],
+ "59": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "60": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "106": [
+  "sql",
+  "sem_filter",
+  "output"
+ ],
+ "107": [
+  "scan",
+  "filter",
+  "sem_topk",
+  "project",
+  "output"
+ ],
+ "61": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "62": [
+  "sql",
+  "sem_topk",
+  "project",
+  "output"
+ ],
+ "63": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "64": [
+  "sql",
+  "distinct",
+  "sem_topk",
+  "output"
+ ],
+ "65": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "952": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "1000": [
+  "sql",
+  "sem_topk",
+  "output"
+ ],
+ "81": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "82": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "85": [
+  "sql",
+  "sem_agg",
+  "output"
+ ],
+ "86": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "distinct",
+  "output"
+ ],
+ "87": [
+  "sql",
+  "sem_agg",
+  "output"
+ ],
+ "88": [
+  "scan",
+  "filter",
+  "sem_agg",
+  "output"
+ ],
+ "89": [
+  "scan",
+  "filter",
+  "project",
+  "scan",
+  "filter",
+  "project",
+  "sem_agg",
+  "output"
+ ],
+ "90": [
+  "scan",
+  "scan",
+  "filter",
+  "join",
+  "scan",
+  "join",
+  "project",
+  "sem_agg",
+  "output"
+ ],
+ "91": [
+  "sql",
+  "sem_agg",
+  "output"
+ ],
+ "92": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "93": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "94": [
+  "scan",
+  "filter",
+  "scan",
+  "join",
+  "project",
+  "output"
+ ],
+ "95": [
+  "sql",
+  "sem_agg",
+  "output"
+ ],
+ "96": [
+  "scan",
+  "filter",
+  "sem_map",
+  "output"
+ ],
+ "97": [
+  "scan",
+  "filter",
+  "sem_map",
+  "output"
+ ],
+ "99": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "100": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "101": [
+  "sql",
+  "sem_map",
+  "output"
+ ],
+ "102": [
+  "scan",
+  "filter",
+  "project",
+  "sem_map",
+  "output"
+ ],
+ "103": [
+  "scan",
+  "sort",
+  "limit",
+  "sem_map",
+  "output"
+ ]
+}
