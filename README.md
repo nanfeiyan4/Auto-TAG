@@ -89,4 +89,5 @@ export TAG_MODEL=deepseek-chat
 - `ANALYSIS.zh.md` - Chinese version of ANALYSIS.md
 - `ANALYSIS.md` - why automatic TAG started behind Text2SQL and hand-written,
   why original-question Text2SQL wins, and what each improvement bought
+- `GAP_ANALYSIS.md` - where sqlop still loses to the expert, query by query
 - `results/` - per-query records for every arm (predictions, gold, calls, errors)
