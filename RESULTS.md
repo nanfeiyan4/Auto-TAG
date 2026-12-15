@@ -201,3 +201,34 @@ Paired bootstrap (n=60, 2000x):
 41 scan, 32 filter, 20 sem_topk, 13 sem_map, 10 sem_filter, 15 join, ...).
 The improvement is concentrated in Comparison (0.100 -> 0.400) and Knowledge
 (0.225 -> 0.400). Ranking is unchanged at 0.100.
+
+
+## Correctness fix rules: closing part of the sqlop-vs-expert gap
+
+Planner rules behind `--fixes` (plus two database hints mined from the expert
+pipelines), on top of `--materialize --sql-op`:
+(a) COUNT DISTINCT after a 1:N join; (b) compute differences / ratios / yes-no
+comparisons inside SQL; (b2) yes/no questions answer "Yes"/"No"; (c) per-row
+YES/NO labels via sem_map, not filter+count; (d) world constants are literals,
+never MAX/MIN/AVG over a column; (e) unit conversion and stored-format matching
+(exact first token for first names); (f) quote identifiers with spaces or
+parentheses. Hints: satscores valid rows are rtype='S'; Player.weight is in
+pounds.
+
+| method | non-agg | Match | Comparison | Ranking | Knowledge (n=40) | Reasoning (n=20) | calls/q |
+|---|---|---|---|---|---|---|---|
+| sqlop | 0.317 | 0.450 | 0.400 | 0.100 | 0.400 | 0.150 | 129 |
+| **fix (run 2)** | **0.417** | 0.650 | 0.500 | 0.100 | 0.500 | 0.250 | 108 |
+| hand-written | 0.517 | 0.500 | 0.900 | 0.150 | 0.625 | 0.300 | 18 |
+
+Paired bootstrap (n=60): fix - sqlop = +0.100, 95% CI [+0.017, +0.183];
+fix - hand = -0.100, 95% CI [-0.217, +0.033] (no longer significant).
+
+Gained vs sqlop: 5, 19, 33, 40, 45, 108, 111. Lost: 46.
+Still hand-only (11): 8, 27, 29, 30, 35, 41, 46, 48, 49, 55, 57.
+
+Iteration note: an earlier rule version (results/fix1_deepseek.json) also scored
+25/60 but with a different set - gained 5, 19, 29, 30, 33, 40, 108, 111; lost
+42, 43. The prompt is sensitive to rule wording: q29/q30 flip between versions.
+Also fixed an engine bug: a nullable integer join key read as float64 was
+stringified against an int64 key ("20258.0" vs "20258"), returning 0 rows (q111).

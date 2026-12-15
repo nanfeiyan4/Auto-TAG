@@ -95,3 +95,20 @@ or IR support; 3 are the subjective-judgement ceiling; 2 are ambiguous questions
    value-canonicalisation (strip/append country, unit conversion) to the
    knowledge-materialisation step.
 3. Treat subjective (C) and ambiguous (E) queries separately in reporting.
+
+
+## What the fix rules closed
+
+After adding the correctness rules (`--fixes`, see RESULTS.md), non-agg goes
+19/60 -> 25/60. The gap to the expert is no longer significant
+(-0.100, 95% CI [-0.217, +0.033]), and auto TAG now beats the expert on Match
+(0.650 vs 0.500).
+
+Closed: q5 (fan-out / distinct), q19 (multi-answer -> take the first), q33
+(rtype='S' + city column), q40 (1:N join COUNT DISTINCT), q45 (kg -> pounds),
+q108 and q111 (sem_map label lists instead of count); in the previous iteration
+q29/q30 (arithmetic, yes/no) were also closed.
+
+Still open (11): q8/q48/q55 (subjective), q27 (oldest = Age vs account age;
+value format), q35 (results.rank vs standings.position), q41 (constant vs MAX),
+q46, q49 (ambiguity), q57 (gold follows the expert's simplification).

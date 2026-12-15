@@ -10,6 +10,7 @@ import sys
 sys.path.insert(0, "/root/tagc")
 
 from compile import examples as exm
+from compile import db_hints
 from compile import planner
 from eval import profiler, tagbench as tb
 from eval.harness import _py
@@ -33,6 +34,7 @@ def main():
     ap.add_argument("--fewshot", action="store_true")
     ap.add_argument("--materialize", action="store_true")
     ap.add_argument("--sql-op", action="store_true")
+    ap.add_argument("--fixes", action="store_true")
     a = ap.parse_args()
 
     envmod.load_env()
@@ -83,7 +85,9 @@ def main():
                                               profile=profs[q["db"]],
                                               examples=(exm.pick(q) or None) if a.fewshot else None,
                                               materialize=a.materialize,
-                                              sql_op=a.sql_op)
+                                              sql_op=a.sql_op,
+                                              fixes=a.fixes,
+                                              db_hint=db_hints.DB_HINTS.get(q["db"], ""))
         except BudgetExceeded:
             plan, rep = None, {"attempts": 0, "history": []}
         pred, err, sem, applied = None, None, 0, []

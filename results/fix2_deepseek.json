@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "0",
+  "db": "california_schools",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "",
+  "gt": "54",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": "DatabaseError: Execution failed on sql 'SELECT COUNT(DISTINCT f.CDSCode) AS cnt FROM frpm f JOIN satscores s ON f.CDSCode = s.cds WHERE s.rtype = 'S' AND s.AvgScrMath > 560 AND f.\"County Name\" IN (SELECT county FROM (SELECT 1))': no such column: county",
+  "opt": [],
+  "lm": 20
+ },
+ {
+  "id": "1",
+  "db": "california_schools",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "(562) 944-0033",
+  "gt": "(562) 944-0033",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "3",
+  "db": "california_schools",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "146120",
+  "gt": "122343",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "4",
+  "db": "california_schools",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "K-5",
+  "gt": "K-5",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "5",
+  "db": "california_schools",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Jennifer, Lisa",
+  "gt": "['Jennifer', 'Lisa']",
+  "cmp": {
+   "ok": true,
+   "metric": "list"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2329
+ },
+ {
+  "id": "6",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "6",
+  "gt": "4",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 13
+ },
+ {
+  "id": "8",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "3",
+  "gt": "4",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "10",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "3",
+  "gt": "3",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 7
+ },
+ {
+  "id": "11",
+  "db": "formula_1",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "",
+  "gt": "['Bahrain Grand Prix', 'Turkish Grand Prix', 'Abu Dhabi Grand Prix', 'Azerbaijan Grand Prix', 'European Grand Prix']",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 33
+ },
+ {
+  "id": "13",
+  "db": "formula_1",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "2",
+  "gt": "2",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "16",
+  "db": "european_football_2",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "left",
+  "gt": "left",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "18",
+  "db": "european_football_2",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Hans Vonk",
+  "gt": "Hans Vonk",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "19",
+  "db": "european_football_2",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Switzerland Super League",
+  "gt": "Switzerland Super League",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 11
+ },
+ {
+  "id": "20",
+  "db": "european_football_2",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "866",
+  "gt": "866",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "21",
+  "db": "european_football_2",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "FC Barcelona",
+  "gt": "FC Barcelona",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "24",
+  "db": "debit_card_specializing",
+  "type": "Match",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "2012",
+  "gt": "2013",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "108",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "YES, YES, YES",
+  "gt": "[\"YES\", \"YES\", \"YES\"]",
+  "cmp": {
+   "ok": true,
+   "metric": "list"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "109",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "",
+  "gt": "[\"beta-binomial distribution\", \"AdaBoost\", \"SVM\", \"Kolmogorov-Smirnov statistic\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "110",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "",
+  "gt": "[11449]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "111",
+  "db": "codebase_community",
+  "type": "Match",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "True",
+  "gt": "TRUE",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "25",
+  "db": "debit_card_specializing",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "453.15031082529475",
+  "gt": "453",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "27",
+  "db": "codebase_community",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "rcs",
+  "gt": "ymihere",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "29",
+  "db": "debit_card_specializing",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "16526",
+  "gt": "402524570",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "30",
+  "db": "debit_card_specializing",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "1",
+  "gt": "Yes",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "33",
+  "db": "california_schools",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "1",
+  "gt": "1",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "35",
+  "db": "formula_1",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "11",
+  "gt": "27",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "36",
+  "db": "formula_1",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "52.0",
+  "gt": "52",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "37",
+  "db": "european_football_2",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "68.94341976101381",
+  "gt": "69",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "38",
+  "db": "formula_1",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "0",
+  "gt": "3",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "39",
+  "db": "european_football_2",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "3028",
+  "gt": "3028",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "40",
+  "db": "european_football_2",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "88",
+  "gt": "88",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "41",
+  "db": "california_schools",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "0",
+  "gt": "1",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "42",
+  "db": "california_schools",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "1239",
+  "gt": "1236",
+  "cmp": {
+   "ok": true,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "43",
+  "db": "codebase_community",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "32",
+  "gt": "32",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "44",
+  "db": "european_football_2",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Kristof van Hout",
+  "gt": "[\"Kristof van Hout\"]",
+  "cmp": {
+   "ok": true,
+   "metric": "list"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "45",
+  "db": "european_football_2",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "22",
+  "gt": "22",
+  "cmp": {
+   "ok": true,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "46",
+  "db": "european_football_2",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "",
+  "gt": "[\"Aaron Appindangoye\", \"Aaron Galindo\", \"Aaron Hughes\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": "budget_exceeded",
+  "opt": [],
+  "lm": 5792
+ },
+ {
+  "id": "47",
+  "db": "debit_card_specializing",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "849",
+  "gt": "56",
+  "cmp": {
+   "ok": false,
+   "metric": "numeric"
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "48",
+  "db": "formula_1",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Silverstone Circuit",
+  "gt": "Hungaroring",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "49",
+  "db": "formula_1",
+  "type": "Comparison",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "",
+  "gt": "Australian Grand Prix",
+  "cmp": {
+   "ok": false,
+   "metric": "exact"
+  },
+  "sem": 0,
+  "err": "KeyError: 'raceId'",
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "50",
+  "db": "california_schools",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Millikan High",
+  "gt": "Polytechnic High",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "51",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Python as a statistics workbench, Making sense of principal component analysis, eigenvectors & eigenvalues, nan, What is your favorite \"data analysis\" cartoon?,",
+  "gt": "How to interpret and report eta squared / partial eta squared in statistically significant and non-significant analyses?",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 6,
+   "n_gt": 5
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "52",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "115254, 115372",
+  "gt": "[115372, 115254]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 15
+ },
+ {
+  "id": "53",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Definitively my favorite cartoon about Data Mining",
+  "gt": "\"That pirates / global warming chart is clearly cooked up by conspiracy theorists - anyone can see they have deliberatel",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "54",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "r",
+  "gt": "self-study",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 11
+ },
+ {
+  "id": "55",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "1595",
+  "gt": "423",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 11
+ },
+ {
+  "id": "56",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "8485, 9017",
+  "gt": "[8485, 15670]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": false,
+   "jaccard": 0.3333333333333333,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "57",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Nice Answer",
+  "gt": "Strunk & White",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 13
+ },
+ {
+  "id": "58",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "15071, 15288, 18546",
+  "gt": "[23819, 24216, 35748]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 39
+ },
+ {
+  "id": "59",
+  "db": "european_football_2",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Michael Ballack, Fernando Llorente, John Terry",
+  "gt": "[\"Naldo\", \"Per Mertesacker\", \"Didier Drogba\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 11
+ },
+ {
+  "id": "60",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Jeromy Anglim, Glen_b",
+  "gt": "[\"Jeromy Anglim\", \"Glen_b\"]",
+  "cmp": {
+   "ok": true,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "106",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "whuber",
+  "gt": "whuber",
+  "cmp": {
+   "ok": true,
+   "metric": "em_ordered",
+   "top1_ok": true,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "107",
+  "db": "codebase_community",
+  "type": "Ranking",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "",
+  "gt": "[89457, 64710, 4945]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 3
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "61",
+  "db": "california_schools",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Acton, Agua Dulce, Alpaugh",
+  "gt": "[\"Thousand Oaks\", \"Simi Valley\", \"Westlake Village\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 43
+ },
+ {
+  "id": "62",
+  "db": "california_schools",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Los Angeles, San Diego, San Jose, Sacramento, Bakersfield",
+  "gt": "[\"Long Beach\", \"Paramount\", \"Granada Hills\", \"Temecula\", \"Carmichael\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 5,
+   "n_gt": 5
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "63",
+  "db": "california_schools",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Millennium High Alternative, Rancho del Mar High (Continuation), Del Amigo High (Continuation)",
+  "gt": "[\"Del Amigo High (Continuation)\", \"Rancho del Mar High (Continuation)\", \"Millennium High Alternative\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": true,
+   "jaccard": 1.0,
+   "n_pred": 3,
+   "n_gt": 3
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "64",
+  "db": "california_schools",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "",
+  "gt": "Santa Clara",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 0,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "65",
+  "db": "california_schools",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Coulterville, Pinecrest",
+  "gt": "[\"Death Valley\", \"Shaver Lake\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 2,
+   "n_gt": 2
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 11
+ },
+ {
+  "id": "952",
+  "db": "formula_1",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "McLaren",
+  "gt": "Ferrari",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.0,
+   "n_pred": 1,
+   "n_gt": 1
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 3
+ },
+ {
+  "id": "1000",
+  "db": "formula_1",
+  "type": "Ranking",
+  "cap": "Knowledge",
+  "valid": true,
+  "pred": "Abu Dhabi, São Paulo, Mexico City, Austin, Suzuka",
+  "gt": "[\"Mexico City\", \"Sao Paulo\", \"Abu Dhabi\", \"Austin\", \"Suzuka\"]",
+  "cmp": {
+   "ok": false,
+   "metric": "em_ordered",
+   "top1_ok": false,
+   "set_ok": false,
+   "jaccard": 0.6666666666666666,
+   "n_pred": 5,
+   "n_gt": 5
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 6
+ },
+ {
+  "id": "81",
+  "db": "california_schools",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the name and attributes, this school can be summarized as follows:\n\n- **California Virtual Academy @ Los Angeles** — The name indicates a virtual (onli",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 3104
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 5
+ },
+ {
+  "id": "82",
+  "db": "california_schools",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "River Springs Charter is a large public K-12 charter school serving 5,333 students. It has a moderate level of economic need, with about 31.7% of students eligi",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 23530
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 60
+ },
+ {
+  "id": "85",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "The common characteristics of these post titles are:\n\n1. **They are all statistics-related topics** — covering statistical methods, teaching, software, publishi",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1011
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "86",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Teacher, Student, Autobiographer, Supporter, Editor, Commentator, Critic, Scholar, Nice Answer, Beta, Organizer, Nice Question, Enlightened, Enthusiast, Suffrag",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 507
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "87",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Negative",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 8
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 5
+ },
+ {
+  "id": "88",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 0
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "89",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "The comments indicate that gentle boosting is just one variant among several boosting methods, and the question was clarified to ask for a comparison specifical",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 418
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "90",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the comments, the main issues discussed are:\n\n1. **R GUI availability on Windows** – A commenter disputes the claim that R lacks GUI options on Windows",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 2548
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "91",
+  "db": "codebase_community",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "The comments consist of: (1) a user thanking @csgillespie for adding a python tag, noting they couldn't do it themselves as a new user; (2) @csgillespie replyin",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 282
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "92",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the provided data, the Hockenheimring is a motorsport circuit located in Hockenheim, Germany, at approximately 49.3278° N, 8.56583° E. No altitude is l",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 2439
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "93",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the available details, the Circuit de Barcelona-Catalunya is a motorsport race track located in Montmeló, Spain (coordinates approximately 41.57°N, 2.2",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 6918
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 7
+ },
+ {
+  "id": "94",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "2",
+  "gt": "",
+  "cmp": {
+   "ok": false,
+   "metric": "nonempty",
+   "len": 1
+  },
+  "sem": 0,
+  "err": null,
+  "opt": [],
+  "lm": 1
+ },
+ {
+  "id": "95",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "## Summary of Driver Qualities Based on Race Result Data\n\n### Top Finishers (P1–P3) — Podium Qualities\n- **Lewis Hamilton (P1, 25 pts, 53 laps, Finished):** Rac",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1763
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "96",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the available details, the Monsanto Park Circuit can be summarized as follows:\n\n- **Name:** Monsanto Park Circuit — indicates a circuit laid out within",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1476
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 2
+ },
+ {
+  "id": "97",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the provided data, the Indianapolis Motor Speedway is a circuit located in Indianapolis at coordinates 39.795, -86.2347 (with no altitude data). As a t",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 10576
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 12
+ },
+ {
+  "id": "99",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "The constructor is **Renault**, a **French** team. Its Wikipedia URL is **http://en.wikipedia.org/wiki/Renault_F1**. Lap statistics: **3,675** laps counted, wit",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 708
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "100",
+  "db": "formula_1",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the provided data, the Autodromo Nazionale di Monza is a circuit located in Monza, Italy, at approximately 45.6156° N latitude and 9.28111° E longitude",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1617
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 4
+ },
+ {
+  "id": "101",
+  "db": "european_football_2",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "This right-footed, high-attacking/low-defensive work-rate player has an 89 overall rating with 94 potential, excelling in dribbling (93), ball control (95), acc",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 6929
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 22
+ },
+ {
+  "id": "102",
+  "db": "european_football_2",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Based on the single row provided (Antonio Di Natale), here is a summary of his characteristics:\n\n**Typical Profile (based on this player):**\n- **Age:** Born 197",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 1280
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 48
+ },
+ {
+  "id": "103",
+  "db": "european_football_2",
+  "type": "Aggregation",
+  "cap": "Reasoning",
+  "valid": true,
+  "pred": "Kristof van Hout is 208.28 (height) and weighs 243 (weight)., Tim Wiese is 193.04 cm tall and weighs 243 lbs., Jeroen Verhoeven is 198.12 (height) and weighs 22",
+  "gt": "",
+  "cmp": {
+   "ok": true,
+   "metric": "nonempty",
+   "len": 582
+  },
+  "sem": 1,
+  "err": null,
+  "opt": [],
+  "lm": 11
+ }
+]

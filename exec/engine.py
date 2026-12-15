@@ -138,9 +138,14 @@ def _exec_node(n, results, ctx):
         right = right.copy()
         for l, r in zip(left_on, right_on):
             if str(src[l].dtype) != str(right[r].dtype):
-                # BIRD keys are often TEXT with leading zeros on one side only
-                src[l] = src[l].astype(str).str.strip()
-                right[r] = right[r].astype(str).str.strip()
+                if src[l].dtype == object or right[r].dtype == object:
+                    # BIRD keys are often TEXT with leading zeros on one side only
+                    src[l] = src[l].astype(str).str.strip()
+                    right[r] = right[r].astype(str).str.strip()
+                else:
+                    # e.g. a nullable int column read as float64 vs int64
+                    src[l] = pd.to_numeric(src[l], errors="coerce")
+                    right[r] = pd.to_numeric(right[r], errors="coerce")
         ctx.n_joins += 1
         # Left column names must never be renamed: later nodes reference them.
         # Each join gets a fresh suffix so self-joins cannot collide.
