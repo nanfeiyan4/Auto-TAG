@@ -123,6 +123,7 @@ initial automatic TAG.
 | expert few-shot + set-semantics IR (fs2) | 0.200 | +1 query | 578 |
 | knowledge materialization rule (km) | 0.200 | +1 query, -75% cost | 223 |
 | raw SQL IR operator (sqlop) | **0.317** | **+7 queries** | 129 |
+| correctness fix rules (fix) | **0.417** | **+6 queries** | 108 |
 
 Details:
 
@@ -150,6 +151,15 @@ Details:
   0.350 with the original-question arm; it mostly degenerates to the SQL arm.
   The oracle union of both arms is 0.433, so there is headroom but no reliable
   selector yet.
+- **Correctness fix rules** (`--fixes`, on top of materialize + sqlop): six
+  SQL/plan correctness rules (COUNT DISTINCT after 1:N joins; compute differences
+  and comparisons in SQL; yes/no wording; per-row YES/NO labels via sem_map;
+  world constants as literals rather than column aggregates; unit conversion and
+  stored-format matching; identifier quoting) plus two mined database hints
+  (`satscores.rtype='S'`, `Player.weight` in pounds). Non-agg 0.317 -> 0.417
+  (+6 queries), calls 129 -> 108, and the gap to the expert is no longer
+  significant. Per-query gap: see GAP_ANALYSIS.md; Chinese write-up:
+  FIX_RESULTS.zh.md.
 
 ## 5. What the results imply
 
@@ -160,8 +170,9 @@ Details:
    when writing SQL - is both cheaper and more accurate.
 3. The IR should not be a straitjacket: allowing a raw SQL node let the model use
    its strongest skill (SQL including literal knowledge) while still keeping
-   semantic operators for row-level judgements. This is the hybrid that produced
-   the best automatic result so far (0.317), still 20 points below the expert.
+   semantic operators for row-level judgements. Together with the correctness
+   rules this hybrid produced the best automatic result so far (0.417), which is
+   no longer significantly below the expert (-0.100, 95% CI [-0.217, +0.033]).
 4. "Text2SQL is not enough" needs a protocol caveat: on the benchmark rewrite it
    underestimates what a modern model can do; on the original question a plain
    SQL baseline reaches 0.350.
