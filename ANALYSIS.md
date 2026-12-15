@@ -17,6 +17,7 @@ databases. Headline metric is exact-match on the 60 non-aggregation queries; the
 | 5 | auto TAG + knowledge materialization (km) | 0.200 | 0.400 | 0.100 | 0.100 | 0.225 | 0.150 | 223 | 0.975 |
 | 6 | **auto TAG + materialization + raw SQL op (sqlop)** | **0.317** | 0.450 | 0.400 | 0.100 | 0.400 | 0.150 | 129 | 1.000* |
 | 7 | expert hand-written (`hand_written.py`) | **0.517** | 0.500 | 0.900 | 0.150 | 0.625 | 0.300 | 18 | 1.000 |
+| 8 | **auto TAG + materialization + raw SQL op + correctness rules (fix)** | **0.417** | **0.650** | 0.500 | 0.100 | 0.500 | 0.250 | 108 | 1.000* |
 
 \* for plans containing a raw-SQL node we only check structure, not column grounding.
 
@@ -27,6 +28,9 @@ Paired bootstrap (2000x, n=60):
 - sqlop - km = +0.117 [+0.033, +0.217]
 - sqlop - text2sql(rewrite) = +0.100 [0.000, +0.200] (borderline)
 - sqlop - hand = -0.200 [-0.333, -0.067]
+- fix - sqlop = +0.100 [+0.017, +0.183]
+- fix - hand = -0.100 [-0.217, +0.033]  (no longer significant)
+- fix - text2sql(original) = +0.067 [-0.067, +0.200]  (not significant)
 
 The hand-written 0.517 reproduces the paper's reported 0.55 on the same model,
 so the reference point is trustworthy; the gap is therefore not a model artifact.
@@ -172,3 +176,30 @@ Details:
 - The hand-written re-run uses a shim (no LOTUS) and routes its 16 gpt-4o
   knowledge calls to deepseek-chat; prompts are equivalent but not identical.
 - Plans with a raw SQL node are only structurally validated.
+
+
+## Final scoreboard (same model, 60 non-aggregation queries)
+
+| rank | method | EM |
+|---|---|---|
+| 1 | expert hand-written | 0.517 |
+| 2 | auto TAG + materialize + sqlop + fixes | 0.417 |
+| 3 | Text2SQL on the original question | 0.350 |
+| 4 | auto TAG + materialize + sqlop | 0.317 |
+| 5 | Text2SQL on the benchmark rewrite | 0.217 |
+| 6 | auto TAG baseline (v3) | 0.183 |
+
+The seven cascaded comparisons collapse into three statistically distinguishable
+bands (2000x bootstrap, n=60):
+
+- Text2SQL(rewrite) 0.217 ~ auto baseline 0.183-0.200 (not distinguishable)
+- sqlop 0.317 ~ Text2SQL(original) 0.350 ~ fix 0.417 (all pairwise CIs contain 0)
+- hand-written 0.517 (above the low band; significantly above Text2SQL(original):
+  +0.167 [+0.033, +0.283]; not significantly above fix: -0.100 [-0.217, +0.033])
+
+Also significant: hand - Text2SQL(rewrite) = +0.300 [+0.183, +0.417];
+Text2SQL(original) - Text2SQL(rewrite) = +0.133 [+0.050, +0.233];
+fix - sqlop = +0.100 [+0.017, +0.183].
+
+The auto TAG fixes are prompt-rule driven and show per-query instability: two
+rule revisions both scored 25/60 but with different correct sets (fix1 vs fix2).
