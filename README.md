@@ -86,6 +86,7 @@ export TAG_MODEL=deepseek-chat
 ## Documentation
 
 - `RESULTS.md` - every number we produced, arm by arm
+- `ANALYSIS.zh.md` - Chinese version of ANALYSIS.md
 - `ANALYSIS.md` - why automatic TAG started behind Text2SQL and hand-written,
   why original-question Text2SQL wins, and what each improvement bought
 - `results/` - per-query records for every arm (predictions, gold, calls, errors)
