@@ -147,3 +147,28 @@ Two findings worth keeping:
 With the rewrite-based SQL arm the router only gains one query (0.233) because
 non-empty SQL answers are usually trusted; the router becomes useful only once a
 better selector is available (oracle union is 0.433).
+
+
+## Knowledge materialization (the knowledge-inlining hypothesis)
+
+Planner rule (off by default, enabled with `--materialize`): world knowledge that
+can be enumerated is resolved by the planner and written directly into the plan
+as literals (`filter {"col":"City","op":"in","val":[...]}`), instead of
+`sem_filter("...")` per row.
+
+| method | non-agg EM | Match | Comparison | Ranking | Knowledge | Reasoning | calls/query |
+|---|---|---|---|---|---|---|---|
+| auto TAG (v3) | 0.183 | 0.350 | 0.100 | 0.100 | 0.175 | 0.200 | 901 |
+| auto TAG + few-shot (fs2) | 0.200 | 0.400 | 0.100 | 0.100 | 0.225 | 0.150 | 578 |
+| **auto TAG + materialize (km)** | **0.200** | 0.400 | 0.100 | 0.100 | **0.225** | 0.150 | **223** |
+| Text2SQL (rewrite) | 0.217 | 0.200 | 0.400 | 0.050 | 0.300 | 0.050 | 1 |
+| expert hand-written | 0.517 | 0.500 | 0.900 | 0.150 | 0.625 | 0.300 | 18 |
+
+Gained vs v3: 13, 16, 43; lost: 108, 46. Valid plans 97.5% (vs 98.8%).
+
+Interpretation: materialization makes the knowledge queries cheaper and slightly
+better (Knowledge 0.175 -> 0.225), but the aggregate gain is one query, because
+the remaining failures are structural and definitional: the planner still ranks
+before filtering (q1: `sort -> limit 1 -> join -> filter`, empty result) and its
+resolved sets are broader than the annotator's (e.g. Bay Area counties -> 74 vs
+gold 54). Writing knowledge as constants is necessary but not sufficient.

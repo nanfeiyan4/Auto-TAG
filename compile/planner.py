@@ -24,6 +24,16 @@ sem_map   {instruction:"<task>", columns:[col], out:"<new_col>"}
 sem_agg   {instruction:"<task>", columns:[col], method?:"single"}
 output    {col?, as?:"scalar"|"list"|"text"}"""
 
+KNOWLEDGE_RULE = """
+9. KNOWLEDGE MATERIALIZATION (IMPORTANT). For facts that are NOT in the database
+   but that you know (a person's height, a country's former name, which cities
+   are in Silicon Valley, which nationalities are Asian), write the resolved
+   literals directly into a filter: {"col":"City","op":"in","val":[...]} or
+   {"col":"height","op":">","val":178}. Never use sem_filter for these facts;
+   sem_filter only handles row-level judgements that cannot be enumerated.
+   If you must resolve a set, give the complete list of common values.
+"""
+
 RULES = """Rules:
 1. Emit ONLY JSON: {"nodes":[{"id":"n1","op":"scan","inputs":[],"params":{...}}, ...]}.
 2. ids are n1,n2,... and every input must reference an EARLIER id.
@@ -74,10 +84,11 @@ EXAMPLES = [
 ]
 
 
-def make_prompt(nl, catalog, profile=None, examples=None):
+def make_prompt(nl, catalog, profile=None, examples=None, materialize=False):
     schema = profile if profile else schema_block(catalog)
+    rules = RULES + (KNOWLEDGE_RULE if materialize else "")
     parts = ["Tables (column types and sampled values):", schema, "",
-             "Available operators:", OPS_DOC, "", RULES, ""]
+             "Available operators:", OPS_DOC, "", rules, ""]
     for q, plan in (examples if examples is not None else EXAMPLES):
         parts.append("Question: %s\nPlan: %s" % (q, json.dumps(plan, ensure_ascii=False)))
         parts.append("")
@@ -109,8 +120,8 @@ def parse_plan(raw):
 
 
 def plan_with_llm(nl, catalog, llm, max_repair=1, verbose=False, profile=None,
-                  examples=None):
-    prompt = make_prompt(nl, catalog, profile, examples)
+                  examples=None, materialize=False):
+    prompt = make_prompt(nl, catalog, profile, examples, materialize)
     history = []
     for attempt in range(max_repair + 1):
         raw = llm.complete(prompt, system=planner_system(), max_tokens=900)

@@ -31,6 +31,7 @@ def main():
     ap.add_argument("--max-calls", type=int, default=3000)
     ap.add_argument("--optimize", action="store_true")
     ap.add_argument("--fewshot", action="store_true")
+    ap.add_argument("--materialize", action="store_true")
     a = ap.parse_args()
 
     envmod.load_env()
@@ -79,7 +80,8 @@ def main():
             plan, rep = planner.plan_with_llm(q["nl"], ctx.catalog, llm,
                                               max_repair=a.max_repair,
                                               profile=profs[q["db"]],
-                                              examples=(exm.pick(q) or None) if a.fewshot else None)
+                                              examples=(exm.pick(q) or None) if a.fewshot else None,
+                                              materialize=a.materialize)
         except BudgetExceeded:
             plan, rep = None, {"attempts": 0, "history": []}
         pred, err, sem, applied = None, None, 0, []
